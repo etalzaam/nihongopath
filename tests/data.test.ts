@@ -12,12 +12,19 @@ describe("validasi data /data", () => {
     expect(new Set(allKana.map((k) => k.id)).size).toBe(allKana.length);
   });
 
-  it("kanji & bunpou sesuai Batch 1 + Batch 2 + Batch 3 dengan id unik", () => {
-    expect(kanjiByLevel.N5).toHaveLength(45);
+  it("kanji & bunpou lengkap (100 N5 Kanji) dengan id & karakter unik", () => {
+    expect(kanjiByLevel.N5).toHaveLength(100);
     expect(kanjiByLevel.N4).toHaveLength(20);
     expect(kanjiByLevel.N3).toHaveLength(15);
-    expect(allKanji).toHaveLength(80);
+    expect(allKanji).toHaveLength(135);
     expect(new Set(allKanji.map((k) => k.id)).size).toBe(allKanji.length);
+    expect(new Set(allKanji.map((k) => k.kanji)).size).toBe(allKanji.length);
+    expect(kanjiByLevel.N5.map((k) => k.id)).toEqual(
+      Array.from({ length: 100 }, (_, i) => `kanji-n5-${String(i + 1).padStart(3, "0")}`),
+    );
+    for (const k of kanjiByLevel.N5) {
+      expect(k.hyougen.length).toBeGreaterThanOrEqual(2);
+    }
 
     expect(bunpouByLevel.N5).toHaveLength(18);
     expect(bunpouByLevel.N4).toHaveLength(9);
