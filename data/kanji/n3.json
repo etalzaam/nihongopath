@@ -1,0 +1,469 @@
+[
+  {
+    "id": "kanji-n3-001",
+    "level": "N3",
+    "kanji": "決",
+    "meaning_id": "Memutuskan",
+    "onyomi": [
+      "ケツ"
+    ],
+    "kunyomi": [
+      "き(める)",
+      "き(まる)"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "予定を決める",
+        "reading": "よていをきめる",
+        "meaning_id": "menentukan jadwal",
+        "example_jp": "来週の旅行の予定を決めました。",
+        "example_reading": "らいしゅう の りょこう の よてい を きめました。",
+        "example_id": "Sudah menentukan jadwal wisata minggu depan."
+      },
+      {
+        "jp": "解決する",
+        "reading": "かいけつする",
+        "meaning_id": "menyelesaikan (masalah)",
+        "example_jp": "話し合って問題を解決しました。",
+        "example_reading": "はなしあって もんだい を かいけつ しました。",
+        "example_id": "Menyelesaikan masalah dengan berdiskusi."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-002",
+    "level": "N3",
+    "kanji": "変",
+    "meaning_id": "Berubah, aneh",
+    "onyomi": [
+      "ヘン"
+    ],
+    "kunyomi": [
+      "か(わる)",
+      "か(える)"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "予定を変更する",
+        "reading": "よていをへんこうする",
+        "meaning_id": "mengubah jadwal",
+        "example_jp": "雨のため予定を変更します。",
+        "example_reading": "あめ の ため よてい を へんこう します。",
+        "example_id": "Jadwal diubah karena hujan."
+      },
+      {
+        "jp": "大変",
+        "reading": "たいへん",
+        "meaning_id": "berat, sangat, gawat",
+        "example_jp": "引っ越しの準備はとても大変でした。",
+        "example_reading": "ひっこし の じゅんび は とても たいへん でした。",
+        "example_id": "Persiapan pindahan sangat melelahkan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-003",
+    "level": "N3",
+    "kanji": "必",
+    "meaning_id": "Pasti, wajib",
+    "onyomi": [
+      "ヒツ"
+    ],
+    "kunyomi": [
+      "かなら(ず)"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "必要",
+        "reading": "ひつよう",
+        "meaning_id": "perlu, dibutuhkan",
+        "example_jp": "手続きにはパスポートが必要です。",
+        "example_reading": "てつづき に は パスポート が ひつよう です。",
+        "example_id": "Untuk prosedur ini diperlukan paspor."
+      },
+      {
+        "jp": "必ず",
+        "reading": "かならず",
+        "meaning_id": "pasti, tanpa kecuali",
+        "example_jp": "明日までに必ず連絡してください。",
+        "example_reading": "あした まで に かならず れんらく して ください。",
+        "example_id": "Tolong pastikan menghubungi sebelum besok."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-004",
+    "level": "N3",
+    "kanji": "連",
+    "meaning_id": "Menghubungkan, membawa serta",
+    "onyomi": [
+      "レン"
+    ],
+    "kunyomi": [
+      "つ(れる)",
+      "つら(なる)"
+    ],
+    "stroke_count": 10,
+    "hyougen": [
+      {
+        "jp": "連絡する",
+        "reading": "れんらくする",
+        "meaning_id": "menghubungi",
+        "example_jp": "遅れる場合は必ず連絡してください。",
+        "example_reading": "おくれる ばあい は かならず れんらく して ください。",
+        "example_id": "Jika terlambat harap pastikan menghubungi."
+      },
+      {
+        "jp": "連れて行く",
+        "reading": "つれていく",
+        "meaning_id": "mengajak pergi",
+        "example_jp": "今度おいしい店に連れて行きますよ。",
+        "example_reading": "こんど おいしい みせ に つれて いきます よ。",
+        "example_id": "Lain kali saya ajak ke restoran yang enak ya."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-005",
+    "level": "N3",
+    "kanji": "確",
+    "meaning_id": "Pasti, memastikan",
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "たし(か)",
+      "たし(かめる)"
+    ],
+    "stroke_count": 15,
+    "hyougen": [
+      {
+        "jp": "確認する",
+        "reading": "かくにんする",
+        "meaning_id": "memastikan / konfirmasi",
+        "example_jp": "提出前にもう一度内容を確認してください。",
+        "example_reading": "ていしゅつまえ に もう いちど ないよう を かくにん して ください。",
+        "example_id": "Sebelum mengumpulkan, tolong periksa kembali isinya."
+      },
+      {
+        "jp": "確か",
+        "reading": "たしか",
+        "meaning_id": "seingat saya / pasti",
+        "example_jp": "確か彼の誕生日は来週だったと思います。",
+        "example_reading": "たしか かれ の たんじょうび は らいしゅう だった と おもいます。",
+        "example_id": "Seingat saya ulang tahunnya minggu depan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-006",
+    "level": "N3",
+    "kanji": "予",
+    "meaning_id": "Sebelumnya, rencana",
+    "onyomi": [
+      "ヨ"
+    ],
+    "kunyomi": [
+      "あらかじ(め)"
+    ],
+    "stroke_count": 4,
+    "hyougen": [
+      {
+        "jp": "予約する",
+        "reading": "よやくする",
+        "meaning_id": "memesan / reservasi",
+        "example_jp": "ホテルをネットで予約しました。",
+        "example_reading": "ホテル を ネット で よやく しました。",
+        "example_id": "Memesan hotel lewat internet."
+      },
+      {
+        "jp": "予定",
+        "reading": "よてい",
+        "meaning_id": "jadwal / rencana",
+        "example_jp": "今週末の予定はありますか。",
+        "example_reading": "こんしゅうまつ の よてい は あります か。",
+        "example_id": "Apakah ada rencana akhir pekan ini?"
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-007",
+    "level": "N3",
+    "kanji": "約",
+    "meaning_id": "Janji, kira-kira",
+    "onyomi": [
+      "ヤク"
+    ],
+    "kunyomi": [],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "約束を守る",
+        "reading": "やくそくをまもる",
+        "meaning_id": "menepati janji",
+        "example_jp": "約束の時間に遅れないでください。",
+        "example_reading": "やくそく の じかん に おくれないで ください。",
+        "example_id": "Tolong jangan terlambat dari waktu janji."
+      },
+      {
+        "jp": "約３０分",
+        "reading": "やくさんじゅっぷん",
+        "meaning_id": "sekitar 30 menit",
+        "example_jp": "駅から会社まで約３０分かかります。",
+        "example_reading": "えき から かいしゃ まで やく さんじゅっぷん かかります。",
+        "example_id": "Dari stasiun ke kantor butuh sekitar 30 menit."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-008",
+    "level": "N3",
+    "kanji": "違",
+    "meaning_id": "Berbeda, salah",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [
+      "ちが(う)",
+      "ちが(える)"
+    ],
+    "stroke_count": 13,
+    "hyougen": [
+      {
+        "jp": "間違う",
+        "reading": "まちがう",
+        "meaning_id": "keliru / salah",
+        "example_jp": "電話番号を間違えました。",
+        "example_reading": "でんわ ばんごう を まちがえました。",
+        "example_id": "Saya salah memasukkan nomor telepon."
+      },
+      {
+        "jp": "違い",
+        "reading": "ちがい",
+        "meaning_id": "perbedaan",
+        "example_jp": "この二つの言葉の違いが分かりません。",
+        "example_reading": "この ふたつ の ことば の ちがい が わかりません。",
+        "example_id": "Saya tidak tahu perbedaan kedua kata ini."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-009",
+    "level": "N3",
+    "kanji": "感",
+    "meaning_id": "Merasakan, kesan",
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [],
+    "stroke_count": 13,
+    "hyougen": [
+      {
+        "jp": "感謝する",
+        "reading": "かんしゃする",
+        "meaning_id": "berterima kasih / bersyukur",
+        "example_jp": "家族の支えに感謝しています。",
+        "example_reading": "かぞく の ささえ に かんしゃ しています。",
+        "example_id": "Saya bersyukur atas dukungan keluarga."
+      },
+      {
+        "jp": "感想",
+        "reading": "かんそう",
+        "meaning_id": "kesan / pendapat",
+        "example_jp": "映画を見た感想を教えてください。",
+        "example_reading": "えいが を みた かんそう を おしえて ください。",
+        "example_id": "Tolong beri tahu kesanmu setelah menonton film."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-010",
+    "level": "N3",
+    "kanji": "情",
+    "meaning_id": "Perasaan, informasi, kondisi",
+    "onyomi": [
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "なさ(け)"
+    ],
+    "stroke_count": 11,
+    "hyougen": [
+      {
+        "jp": "情報",
+        "reading": "じょうほう",
+        "meaning_id": "informasi",
+        "example_jp": "最新の情報を調べています。",
+        "example_reading": "さいしん の じょうほう を しらべています。",
+        "example_id": "Sedang mencari informasi terbaru."
+      },
+      {
+        "jp": "事情",
+        "reading": "じじょう",
+        "meaning_id": "alasan / keadaan",
+        "example_jp": "家庭の事情で早退します。",
+        "example_reading": "かてい の じじょう で そうたい します。",
+        "example_id": "Pulang lebih awal karena urusan keluarga."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-011",
+    "level": "N3",
+    "kanji": "報",
+    "meaning_id": "Laporan, berita, membalas",
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "むく(いる)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "報告する",
+        "reading": "ほうこくする",
+        "meaning_id": "melaporkan",
+        "example_jp": "結果を上司に報告しました。",
+        "example_reading": "けっか を じょうし に ほうこく しました。",
+        "example_id": "Saya sudah melaporkan hasilnya ke atasan."
+      },
+      {
+        "jp": "天気予報",
+        "reading": "てんきよほう",
+        "meaning_id": "prakiraan cuaca",
+        "example_jp": "予報によると明日は雪だそうです。",
+        "example_reading": "よほう に よると あした は ゆき だ そう です。",
+        "example_id": "Menurut prakiraan, besok akan turun salju."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-012",
+    "level": "N3",
+    "kanji": "相",
+    "meaning_id": "Saling, lawan bicara",
+    "onyomi": [
+      "ソウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "あい"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "相談する",
+        "reading": "そうだんする",
+        "meaning_id": "berkonsultasi / berdiskusi",
+        "example_jp": "困ったときは先輩に相談します。",
+        "example_reading": "こまった とき は せんぱい に そうだん します。",
+        "example_id": "Saat kesulitan saya berkonsultasi dengan senior."
+      },
+      {
+        "jp": "相手",
+        "reading": "あいて",
+        "meaning_id": "lawan bicara / pasangan",
+        "example_jp": "相手の気持ちを考えて話しましょう。",
+        "example_reading": "あいて の きもち を かんがえて はなしましょう。",
+        "example_id": "Mari berbicara dengan memikirkan perasaan lawan bicara."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-013",
+    "level": "N3",
+    "kanji": "談",
+    "meaning_id": "Berbincang, berdiskusi",
+    "onyomi": [
+      "ダン"
+    ],
+    "kunyomi": [],
+    "stroke_count": 15,
+    "hyougen": [
+      {
+        "jp": "冗談",
+        "reading": "じょうだん",
+        "meaning_id": "candaan / gurauan",
+        "example_jp": "冗談を言って皆を笑わせました。",
+        "example_reading": "じょうだん を いって みんな を わらわせました。",
+        "example_id": "Melontarkan candaan dan membuat semua orang tertawa."
+      },
+      {
+        "jp": "面談",
+        "reading": "めんだん",
+        "meaning_id": "wawancara / pertemuan tatap muka",
+        "example_jp": "来週、人事部と面談があります。",
+        "example_reading": "らいしゅう、じんじぶ と めんだん が あります。",
+        "example_id": "Minggu depan ada pertemuan tatap muka dengan HRD."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-014",
+    "level": "N3",
+    "kanji": "残",
+    "meaning_id": "Tersisa, menyesal",
+    "onyomi": [
+      "ザン"
+    ],
+    "kunyomi": [
+      "のこ(る)",
+      "のこ(す)"
+    ],
+    "stroke_count": 10,
+    "hyougen": [
+      {
+        "jp": "残念",
+        "reading": "ざんねん",
+        "meaning_id": "sayang sekali / kecewa",
+        "example_jp": "参加できなくて本当に残念です。",
+        "example_reading": "さんか できなくて ほんとう に ざんねん です。",
+        "example_id": "Sungguh disayangkan saya tidak bisa ikut."
+      },
+      {
+        "jp": "残業",
+        "reading": "ざんぎょう",
+        "meaning_id": "lembur",
+        "example_jp": "今週は毎日残業しています。",
+        "example_reading": "こんしゅう は まいにち ざんぎょう しています。",
+        "example_id": "Minggu ini saya lembur setiap hari."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n3-015",
+    "level": "N3",
+    "kanji": "頼",
+    "meaning_id": "Meminta tolong, mengandalkan",
+    "onyomi": [
+      "ライ"
+    ],
+    "kunyomi": [
+      "たの(む)",
+      "たよ(る)"
+    ],
+    "stroke_count": 16,
+    "hyougen": [
+      {
+        "jp": "頼む",
+        "reading": "たのむ",
+        "meaning_id": "meminta tolong",
+        "example_jp": "友達に荷物を預かってもらうよう頼みました。",
+        "example_reading": "ともだち に にもつ を あずかって もらう よう たのみました。",
+        "example_id": "Meminta tolong teman untuk menitipkan barang."
+      },
+      {
+        "jp": "信頼",
+        "reading": "しんらい",
+        "meaning_id": "kepercayaan",
+        "example_jp": "お客様からの信頼が一番大切です。",
+        "example_reading": "おきゃくさま から の しんらい が いちばん たいせつ です。",
+        "example_id": "Kepercayaan dari pelanggan adalah yang terpenting."
+      }
+    ]
+  }
+]

@@ -1,0 +1,121 @@
+{
+  "exam_id": "jlpt-n5-02",
+  "exam_type": "JLPT_N5",
+  "title": "Simulasi JLPT N5 Paket 2",
+  "total_time_minutes": 90,
+  "passing_score": 80,
+  "max_score": 180,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji-Goi (Huruf & Kosakata)",
+      "time_minutes": 20,
+      "questions": [
+        {
+          "q_id": "n5-2-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih cara baca yang benar untuk Kanji yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "<u>去年</u> の なつ、うみへ いきました。",
+          "options": [
+            "ことし",
+            "きょねん",
+            "らいねん",
+            "まいねん"
+          ],
+          "answer_index": 1,
+          "explanation_id": "去年 (tahun lalu) dibaca きょねん."
+        },
+        {
+          "q_id": "n5-2-mg-02",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih Kanji yang tepat untuk kata yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "えきの まえに <u>あたらしい</u> みせが できました。",
+          "options": [
+            "古い",
+            "新しい",
+            "高い",
+            "安い"
+          ],
+          "answer_index": 1,
+          "explanation_id": "あたらしい (baru) ditulis dengan Kanji 新しい."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Bunpou & Dokkai (Tata Bahasa & Membaca)",
+      "time_minutes": 40,
+      "questions": [
+        {
+          "q_id": "n5-2-dk-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih partikel atau bentuk kata yang paling tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "ごはんを (　　) あとで、コーヒーを のみます。",
+          "options": [
+            "たべる",
+            "たべて",
+            "たべた",
+            "たべます"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Pola 'setelah ~' menggunakan bentuk-Ta + あとで (食べたあとで)."
+        },
+        {
+          "q_id": "n5-2-dk-02",
+          "question_type": "reading_passage",
+          "instruction": "Baca memo singkat berikut lalu jawab pertanyaannya.",
+          "passage": "マリアさんへ\nきょうは ともだちと ばんごはんを たべてから かえります。\nれいぞうこに カレーが ありますから、あたためて たべてください。\nわたしは １０じごろ かえります。\n母",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "マリアさんの お母さんは きょう どこで ばんごはんを たべますか。",
+          "options": [
+            "うちで カレーを たべます。",
+            "ともだちと そとで たべます。",
+            "マリアさんと いっしょに たべます。",
+            "きょうは ばんごはんを たべません。"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Ibu menulis akan makan malam bersama teman dulu baru pulang (ともだちと ばんごはんを たべてから かえります)."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 30,
+      "questions": [
+        {
+          "q_id": "n5-2-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/n5_2_ck_01.mp3",
+          "audio_script": "お店で女の人が店員と話しています。女の人は全部でいくら払いますか。\n女：すみません、このりんごはいくらですか。\n男：ひとつ１５０円です。\n女：じゃあ、ふたつください。あと、このバナナもください。\n男：バナナは２００円です。\n質問：女の人は全部でいくら払いますか。",
+          "prompt": "女の人は全部でいくら払いますか。",
+          "options": [
+            "３５０円",
+            "４００円",
+            "５００円",
+            "５５０円"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Apel 2 buah (150 x 2 = 300 yen) + pisang 200 yen = total 500 yen (５００円)."
+        }
+      ]
+    }
+  ]
+}

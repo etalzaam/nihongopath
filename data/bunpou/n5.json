@@ -1,0 +1,610 @@
+[
+  {
+    "id": "bunpou-n5-001",
+    "level": "N5",
+    "pattern": "A は B です",
+    "meaning_id": "A adalah B",
+    "connection": "Kata Benda 1 + は + Kata Benda 2 / Kata Sifat-na + です",
+    "notes_id": "Partikel は dibaca 'wa' dan menandai topik kalimat.",
+    "examples": [
+      {
+        "jp": "わたしは学生です。",
+        "reading": "わたし は がくせい です。",
+        "meaning_id": "Saya adalah pelajar."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "やまださん (　　) エンジニアです。",
+        "options": [
+          "を",
+          "は",
+          "へ",
+          "で"
+        ],
+        "answer_index": 1,
+        "explanation_id": "は digunakan untuk menandai topik kalimat (Yamada-san)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-002",
+    "level": "N5",
+    "pattern": "Tempat で Kata Kerja",
+    "meaning_id": "Melakukan aktivitas di [Tempat]",
+    "connection": "Kata Benda (Tempat) + で + Kata Kerja Aksi",
+    "notes_id": "Bedakan dengan に yang dipakai untuk keberadaan (あります/います) atau tujuan pergi.",
+    "examples": [
+      {
+        "jp": "図書館で勉強します。",
+        "reading": "としょかん で べんきょう します。",
+        "meaning_id": "Belajar di perpustakaan."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "スーパー (　　) りんごを買いました。",
+        "options": [
+          "に",
+          "を",
+          "で",
+          "から"
+        ],
+        "answer_index": 2,
+        "explanation_id": "Membeli (買う) adalah aktivitas di suatu lokasi, sehingga memakai partikel で."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-003",
+    "level": "N5",
+    "pattern": "Kata Kerja (て形) + ください",
+    "meaning_id": "Tolong lakukan ~",
+    "connection": "Kata Kerja bentuk-Te + ください",
+    "notes_id": "Pola permintaan sopan yang sangat sering muncul di soal Kaiwa JFT dan JLPT N5.",
+    "examples": [
+      {
+        "jp": "ゆっくり話してください。",
+        "reading": "ゆっくり はなして ください。",
+        "meaning_id": "Tolong bicara perlahan."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "ちょっと (　　) ください。",
+        "options": [
+          "まつ",
+          "まって",
+          "まった",
+          "まちます"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Bentuk-Te dari 待つ (matsu) adalah 待って (matte)."
+      },
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "つくえの",
+          "___",
+          "___",
+          "★",
+          "___",
+          "あります。"
+        ],
+        "fragments": [
+          "うえに",
+          "にほんご",
+          "の",
+          "ほんが"
+        ],
+        "correct_order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Urutan kalimat: つくえの [うえに] [にほんご] [の] [ほんが] あります (Di atas meja ada buku bahasa Jepang)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-004",
+    "level": "N5",
+    "pattern": "〜があります / 〜がいます",
+    "meaning_id": "Ada ~ (benda mati / makhluk hidup)",
+    "connection": "Kata Benda + が + あります (benda mati/tumbuhan) / います (manusia/hewan)",
+    "notes_id": "Lokasi tempat berada ditandai dengan partikel に, bukan で.",
+    "examples": [
+      {
+        "jp": "部屋にエアコンがあります。",
+        "reading": "へや に エアコン が あります。",
+        "meaning_id": "Di kamar ada AC."
+      },
+      {
+        "jp": "公園に猫がいます。",
+        "reading": "こうえん に ねこ が います。",
+        "meaning_id": "Di taman ada kucing."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "きょうしつに せんせいが (　　)。",
+        "options": [
+          "あります",
+          "います",
+          "します",
+          "いきます"
+        ],
+        "answer_index": 1,
+        "explanation_id": "先生 (guru) adalah makhluk hidup, sehingga menggunakan います."
+      },
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "あそこに",
+          "___",
+          "___",
+          "★",
+          "___",
+          "います。"
+        ],
+        "fragments": [
+          "が",
+          "しろい",
+          "にひき",
+          "いぬ"
+        ],
+        "correct_order": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Urutan benar: あそこに [しろい] [いぬ] [が] [にひき] います (Di sana ada dua ekor anjing putih)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-005",
+    "level": "N5",
+    "pattern": "Tempat へ 行きます / 来ます / 帰ります",
+    "meaning_id": "Pergi / datang / pulang ke [Tempat]",
+    "connection": "Kata Benda (Tujuan) + へ + Kata Kerja Perpindahan",
+    "notes_id": "Partikel へ dibaca 'e' dan menekankan arah tujuan.",
+    "examples": [
+      {
+        "jp": "明日、東京へ行きます。",
+        "reading": "あした、とうきょう へ いきます。",
+        "meaning_id": "Besok pergi ke Tokyo."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "きのう ともだちの うち (　　) いきました。",
+        "options": [
+          "で",
+          "を",
+          "へ",
+          "は"
+        ],
+        "answer_index": 2,
+        "explanation_id": "Partikel へ menandai tujuan perpindahan untuk kata kerja 行きます."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-006",
+    "level": "N5",
+    "pattern": "〜ませんか",
+    "meaning_id": "Maukah kamu ~ ? (Ajakan sopan)",
+    "connection": "Kata Kerja bentuk-Masu (buang ます) + ませんか",
+    "notes_id": "Lebih sopan dan memberi ruang menolak dibanding 〜ましょう.",
+    "examples": [
+      {
+        "jp": "いっしょに昼ごはんを食べませんか。",
+        "reading": "いっしょ に ひるごはん を たべませんか。",
+        "meaning_id": "Maukah makan siang bersama?"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "にちようびに いっしょに えいがを (　　)。",
+        "options": [
+          "みますか",
+          "みませんか",
+          "みましたか",
+          "みてください"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Kata いっしょに (bersama) cocok dipasangkan dengan pola ajakan 〜ませんか."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-007",
+    "level": "N5",
+    "pattern": "〜ましょう",
+    "meaning_id": "Mari kita ~",
+    "connection": "Kata Kerja bentuk-Masu (buang ます) + ましょう",
+    "notes_id": "Dipakai untuk mengajak secara aktif atau menyetujui ajakan 〜ませんか.",
+    "examples": [
+      {
+        "jp": "少し休みましょう。",
+        "reading": "すこし やすみましょう。",
+        "meaning_id": "Mari istirahat sebentar."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "A: いっしょに コーヒーを のみませんか。\nB: ええ、(　　)。",
+        "options": [
+          "のみません",
+          "のみましょう",
+          "のんでください",
+          "のみたい"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Respons setuju yang natural terhadap ajakan 〜ませんか adalah ええ、〜ましょう."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-008",
+    "level": "N5",
+    "pattern": "〜ています",
+    "meaning_id": "Sedang melakukan ~ / Dalam keadaan ~",
+    "connection": "Kata Kerja bentuk-Te (て形) + います",
+    "notes_id": "Menyatakan aksi yang sedang berlangsung (sedang makan) atau status (tinggal di, menikah, bekerja di).",
+    "examples": [
+      {
+        "jp": "今、雨が降っています。",
+        "reading": "いま、あめ が ふっています。",
+        "meaning_id": "Sekarang sedang turun hujan."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "たなかさんは いま でんわで (　　)。",
+        "options": [
+          "はなします",
+          "はなしました",
+          "はなしています",
+          "はなしたいです"
+        ],
+        "answer_index": 2,
+        "explanation_id": "Adanya keterangan 今 (sekarang) menunjukkan aksi sedang berlangsung: 話しています."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-009",
+    "level": "N5",
+    "pattern": "〜たいです",
+    "meaning_id": "Ingin melakukan ~",
+    "connection": "Kata Kerja bentuk-Masu (buang ます) + たいです",
+    "notes_id": "Hanya untuk keinginan diri sendiri (atau bertanya ke lawan bicara). Objeknya bisa memakai を atau が.",
+    "examples": [
+      {
+        "jp": "日本へ行きたいです。",
+        "reading": "にほん へ いきたい です。",
+        "meaning_id": "Saya ingin pergi ke Jepang."
+      }
+    ],
+    "drills": [
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "なつやすみに",
+          "___",
+          "___",
+          "★",
+          "___",
+          "です。"
+        ],
+        "fragments": [
+          "いきたい",
+          "ほっかいどうへ",
+          "に",
+          "りょこう"
+        ],
+        "correct_order": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Urutan benar: なつやすみに [ほっかいどうへ] [りょこう] [に] [いきたい] です (Liburan musim panas ingin pergi berwisata ke Hokkaido)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-010",
+    "level": "N5",
+    "pattern": "〜てもいいですか",
+    "meaning_id": "Bolehkah saya ~ ?",
+    "connection": "Kata Kerja bentuk-Te (て形) + もいいですか",
+    "notes_id": "Pola meminta izin yang sangat sering muncul di percakapan JFT-Basic dan JLPT N5.",
+    "examples": [
+      {
+        "jp": "ここで写真を撮ってもいいですか。",
+        "reading": "ここで しゃしん を とっても いい です か。",
+        "meaning_id": "Bolehkah saya mengambil foto di sini?"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "すみません、まどを (　　) もいいですか。",
+        "options": [
+          "あける",
+          "あけて",
+          "あけた",
+          "あけます"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Pola izin memakai bentuk-Te: 開ける → 開けてもいいですか."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-011",
+    "level": "N5",
+    "pattern": "〜てはいけません",
+    "meaning_id": "Tidak boleh ~ (larangan)",
+    "connection": "Kata Kerja bentuk-Te (て形) + はいけません",
+    "notes_id": "Digunakan untuk menyatakan aturan atau larangan resmi.",
+    "examples": [
+      {
+        "jp": "ここでタバコを吸ってはいけません。",
+        "reading": "ここで タバコ を すっては いけません。",
+        "meaning_id": "Tidak boleh merokok di sini."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "びじゅつかんで しゃしんを (　　) はいけません。",
+        "options": [
+          "とる",
+          "とって",
+          "とった",
+          "とります"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Pola larangan memakai bentuk-Te: 撮る → 撮ってはいけません."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-012",
+    "level": "N5",
+    "pattern": "〜ないでください",
+    "meaning_id": "Tolong jangan ~",
+    "connection": "Kata Kerja bentuk-Nai (ない形) + でください",
+    "notes_id": "Permintaan sopan agar seseorang tidak melakukan sesuatu.",
+    "examples": [
+      {
+        "jp": "傘を忘れないでください。",
+        "reading": "かさ を わすれないで ください。",
+        "meaning_id": "Tolong jangan lupa payungnya."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "あぶないですから、ここに (　　) でください。",
+        "options": [
+          "はいらない",
+          "はいって",
+          "はいる",
+          "はいります"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola 'tolong jangan' memakai bentuk-Nai: 入らないでください."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-013",
+    "level": "N5",
+    "pattern": "〜たことがあります",
+    "meaning_id": "Pernah melakukan ~",
+    "connection": "Kata Kerja bentuk-Ta (た形) + ことがあります",
+    "notes_id": "Menyatakan pengalaman hidup. Bentuk negatifnya: 〜たことがありません (belum pernah).",
+    "examples": [
+      {
+        "jp": "富士山に登ったことがあります。",
+        "reading": "ふじさん に のぼった こと が あります。",
+        "meaning_id": "Saya pernah mendaki Gunung Fuji."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "わたしは すしを (　　) ことがあります。",
+        "options": [
+          "たべる",
+          "たべて",
+          "たべた",
+          "たべない"
+        ],
+        "answer_index": 2,
+        "explanation_id": "Menyatakan pengalaman menggunakan bentuk-Ta: 食べたことがあります."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-014",
+    "level": "N5",
+    "pattern": "〜から (Alasan)",
+    "meaning_id": "Karena ~",
+    "connection": "Kalimat (Alasan) + から、Kalimat (Akibat)",
+    "notes_id": "Menyatakan alasan yang bersifat subjektif atau langsung.",
+    "examples": [
+      {
+        "jp": "今日は雨ですから、出かけません。",
+        "reading": "きょう は あめ です から、でかけません。",
+        "meaning_id": "Karena hari ini hujan, saya tidak keluar rumah."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "じかんが ありません (　　)、タクシーで いきましょう。",
+        "options": [
+          "が",
+          "から",
+          "を",
+          "まで"
+        ],
+        "answer_index": 1,
+        "explanation_id": "から menghubungkan alasan (tidak ada waktu) dengan ajakan (mari naik taksi)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-015",
+    "level": "N5",
+    "pattern": "〜たり、〜たりします",
+    "meaning_id": "Melakukan ~, ~, dan sebagainya",
+    "connection": "KK bentuk-Ta + り、KK bentuk-Ta + り + します",
+    "notes_id": "Menyebutkan beberapa contoh kegiatan yang tidak berurutan.",
+    "examples": [
+      {
+        "jp": "休みの日は本を読んだり、音楽を聞いたりします。",
+        "reading": "やすみ の ひ は ほん を よんだり、おんがく を きいたり します。",
+        "meaning_id": "Pada hari libur saya membaca buku, mendengarkan musik, dsb."
+      }
+    ],
+    "drills": [
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "にちようびは",
+          "___",
+          "___",
+          "★",
+          "___",
+          "します。"
+        ],
+        "fragments": [
+          "したり",
+          "テレビを",
+          "そうじを",
+          "みたり"
+        ],
+        "correct_order": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Urutan benar: にちようびは [そうじを] [したり] [テレビを] [みたり] します."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-016",
+    "level": "N5",
+    "pattern": "〜のまえに / 〜たあとで",
+    "meaning_id": "Sebelum ~ / Setelah ~",
+    "connection": "KK bentuk kamus + まえに | KK bentuk-Ta + あとで",
+    "notes_id": "Perhatikan bentuk kata kerjanya: sebelum memakai bentuk kamus, sesudah memakai bentuk-Ta.",
+    "examples": [
+      {
+        "jp": "寝る前に歯を磨きます。",
+        "reading": "ねる まえ に は を みがきます。",
+        "meaning_id": "Menggosok gigi sebelum tidur."
+      },
+      {
+        "jp": "ご飯を食べたあとで薬を飲みます。",
+        "reading": "ごはん を たべた あと で くすり を のみます。",
+        "meaning_id": "Minum obat setelah makan."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "しごとが (　　) あとで、スーパーへ いきます。",
+        "options": [
+          "おわる",
+          "おわった",
+          "おわって",
+          "おわります"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Sebelum あとで wajib menggunakan kata kerja bentuk-Ta (終わった)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-017",
+    "level": "N5",
+    "pattern": "〜ほうが〜より",
+    "meaning_id": "A lebih [sifat] daripada B",
+    "connection": "A のほうが B より + Kata Sifat",
+    "notes_id": "Pola perbandingan dua hal.",
+    "examples": [
+      {
+        "jp": "電車の方がバスより速いです。",
+        "reading": "でんしゃ の ほう が バス より はやい です。",
+        "meaning_id": "Kereta lebih cepat daripada bus."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "きのう (　　) きょうのほうが あついです。",
+        "options": [
+          "より",
+          "ほど",
+          "から",
+          "まで"
+        ],
+        "answer_index": 0,
+        "explanation_id": "より berarti 'daripada' untuk membandingkan kemarin dengan hari ini."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n5-018",
+    "level": "N5",
+    "pattern": "〜のが好きです / 上手です",
+    "meaning_id": "Suka / pandai melakukan ~",
+    "connection": "KK bentuk kamus + のが + 好きです / 上手です / 下手です",
+    "notes_id": "Partikel の mengubah kata kerja menjadi kata benda (nominalisasi).",
+    "examples": [
+      {
+        "jp": "私は料理を作るのが好きです。",
+        "reading": "わたし は りょうり を つくる の が すき です。",
+        "meaning_id": "Saya suka memasak."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "あねは ピアノを (　　) のが じょうずです。",
+        "options": [
+          "ひく",
+          "ひいて",
+          "ひいた",
+          "ひきます"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Sebelum のが menggunakan bentuk kamus (ひく)."
+      }
+    ]
+  }
+]

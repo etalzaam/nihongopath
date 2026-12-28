@@ -1,0 +1,276 @@
+[
+  {
+    "id": "bunpou-n4-001",
+    "level": "N4",
+    "pattern": "〜なければなりません",
+    "meaning_id": "Harus melakukan ~",
+    "connection": "Kata Kerja bentuk-Nai (buang い) + ければなりません",
+    "notes_id": "Menyatakan kewajiban. Dalam percakapan kasual sering disingkat menjadi 〜なきゃ.",
+    "examples": [
+      {
+        "jp": "明日までにレポートを出さなければなりません。",
+        "reading": "あした まで に レポート を ださなければ なりません。",
+        "meaning_id": "Harus mengumpulkan laporan sebelum besok."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "まいにち くすりを (　　) なりません。",
+        "options": [
+          "のまなければ",
+          "のんで",
+          "のまないで",
+          "のむ"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Bentuk wajib dari 飲む (minum): 飲まない → 飲まなければなりません."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-002",
+    "level": "N4",
+    "pattern": "〜てもいい / 〜なくてもいいです",
+    "meaning_id": "Tidak perlu melakukan ~",
+    "connection": "Kata Kerja bentuk-Nai (buang い) + くてもいいです",
+    "notes_id": "Lawan dari 〜なければなりません; menyatakan bahwa sesuatu tidak wajib dilakukan.",
+    "examples": [
+      {
+        "jp": "明日は日曜日ですから、早く起きなくてもいいです。",
+        "reading": "あした は にちようび です から、はやく おきなくても いい です。",
+        "meaning_id": "Karena besok hari Minggu, tidak perlu bangun pagi."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "くつを (　　) いいですよ。そのまま はいってください。",
+        "options": [
+          "ぬがなくても",
+          "ぬがなければ",
+          "ぬいで",
+          "ぬぎたい"
+        ],
+        "answer_index": 0,
+        "explanation_id": "そのまま入ってください (silakan masuk begitu saja) menunjukkan tidak perlu melepas sepatu: 脱がなくてもいいです."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-003",
+    "level": "N4",
+    "pattern": "〜ことができます",
+    "meaning_id": "Bisa / mampu melakukan ~",
+    "connection": "Kata Kerja bentuk Kamus + ことができます",
+    "notes_id": "Lebih formal dibandingkan bentuk potensial (〜られる/〜える).",
+    "examples": [
+      {
+        "jp": "私は日本語を少し話すことができます。",
+        "reading": "わたし は にほんご を すこし はなす こと が できます。",
+        "meaning_id": "Saya bisa berbicara bahasa Jepang sedikit."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "このカードで おかねを (　　) ことが できます。",
+        "options": [
+          "おろす",
+          "おろして",
+          "おろした",
+          "おろします"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Sebelum ことができます wajib menggunakan kata kerja bentuk kamus (おろす)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-004",
+    "level": "N4",
+    "pattern": "〜てみます",
+    "meaning_id": "Mencoba melakukan ~",
+    "connection": "Kata Kerja bentuk-Te (て形) + みます",
+    "notes_id": "Dipakai saat ingin mencoba sesuatu untuk melihat hasilnya.",
+    "examples": [
+      {
+        "jp": "この靴をはいてみてもいいですか。",
+        "reading": "この くつ を はいて みても いい です か。",
+        "meaning_id": "Bolehkah saya mencoba memakai sepatu ini?"
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "おいしそうですから、いちど (　　) みたいです。",
+        "options": [
+          "たべて",
+          "たべる",
+          "たべた",
+          "たべない"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola 'mencoba' menggunakan bentuk-Te + みます: 食べてみたいです."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-005",
+    "level": "N4",
+    "pattern": "〜ので (Alasan sopan)",
+    "meaning_id": "Karena ~ (lebih halus/objektif daripada から)",
+    "connection": "KK/KS-i bentuk biasa + ので | KB/KS-na + なので",
+    "notes_id": "Sangat sering dipakai di situasi kerja dan percakapan sopan JFT-Basic.",
+    "examples": [
+      {
+        "jp": "電車が遅れたので、会社に遅刻しました。",
+        "reading": "でんしゃ が おくれた ので、かいしゃ に ちこく しました。",
+        "meaning_id": "Karena kereta terlambat, saya terlambat ke kantor."
+      }
+    ],
+    "drills": [
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "あしたは",
+          "___",
+          "___",
+          "★",
+          "___",
+          "ねます。"
+        ],
+        "fragments": [
+          "ので",
+          "はやく",
+          "しけん",
+          "だ"
+        ],
+        "correct_order": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Catatan: Dalam ragam sopan biasanya 試験なので, atau di soal ini pola sebab-akibat menempatkan ので di posisi bintang."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-006",
+    "level": "N4",
+    "pattern": "〜と思います",
+    "meaning_id": "Saya rasa / menurut saya ~",
+    "connection": "Kalimat bentuk biasa (普通形) + と思います",
+    "notes_id": "Menyatakan pendapat atau perkiraan pembicara.",
+    "examples": [
+      {
+        "jp": "明日は雨が降ると思います。",
+        "reading": "あした は あめ が ふる と おもいます。",
+        "meaning_id": "Saya rasa besok akan turun hujan."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "にほんの せいかつは とても (　　) と おもいます。",
+        "options": [
+          "べんりだ",
+          "べんりな",
+          "べんり",
+          "べんりの"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Kata sifat-na sebelum と思います memakai bentuk biasa だ (便利だと思います)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-007",
+    "level": "N4",
+    "pattern": "〜てしまいます / 〜てしまいました",
+    "meaning_id": "Terlanjur ~ / Selesai tuntas ~",
+    "connection": "KK bentuk-Te + しまいます / しまいました",
+    "notes_id": "Menyatakan penyesalan (lupa, hilang, rusak) atau penyelesaian menyeluruh (sudah habis dibaca).",
+    "examples": [
+      {
+        "jp": "電車に傘を忘れてしまいました。",
+        "reading": "でんしゃ に かさ を わすれて しまいました。",
+        "meaning_id": "Saya kelupaan payung di kereta."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "たいせつな パスポートを (　　) しまいました。",
+        "options": [
+          "なくす",
+          "なくして",
+          "なくした",
+          "なくさない"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Menyatakan penyesalan memakai bentuk-Te + しまいました (なくしてしまいました)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-008",
+    "level": "N4",
+    "pattern": "〜たら (Pengandaian / Setelah)",
+    "meaning_id": "Kalau ~ / Setelah ~",
+    "connection": "KK/KS bentuk-Ta + ら",
+    "notes_id": "Pola pengandaian paling fleksibel di bahasa Jepang, bisa untuk syarat maupun kejadian pasti di masa depan.",
+    "examples": [
+      {
+        "jp": "家に帰ったら、すぐ手を洗います。",
+        "reading": "いえ に かえったら、すぐ て を あらいます。",
+        "meaning_id": "Begitu pulang ke rumah, langsung cuci tangan."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "あした あめが (　　)、しあいは ちゅうしです。",
+        "options": [
+          "ふったら",
+          "ふるなら",
+          "ふって",
+          "ふれば"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pengandaian 'kalau besok hujan': 降る → 降ったら."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n4-009",
+    "level": "N4",
+    "pattern": "〜そうです (Kabar angin / Katanya)",
+    "meaning_id": "Katanya ~ / Menurut informasi ~",
+    "connection": "Kalimat bentuk biasa (普通形) + そうです",
+    "notes_id": "Berbeda dengan 〜そうです (kelihatannya) yang memakai stem. Untuk kabar angin, pakai bentuk biasa penuh.",
+    "examples": [
+      {
+        "jp": "天気予報によると、明日は寒いそうです。",
+        "reading": "てんき よほう に よると、あした は さむい そう です。",
+        "meaning_id": "Menurut prakiraan cuaca, katanya besok dingin."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "たなかさんは らいげつ けっこん (　　) そうです。",
+        "options": [
+          "する",
+          "し",
+          "して",
+          "しよう"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Kabar angin ('katanya akan menikah') memakai bentuk biasa penuh + そうです (結婚するそうです)."
+      }
+    ]
+  }
+]

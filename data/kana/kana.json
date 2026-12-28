@@ -1,0 +1,671 @@
+{
+  "gojuon": [
+    {
+      "id": "kana-a",
+      "romaji": "a",
+      "h": "あ",
+      "k": "ア"
+    },
+    {
+      "id": "kana-i",
+      "romaji": "i",
+      "h": "い",
+      "k": "イ"
+    },
+    {
+      "id": "kana-u",
+      "romaji": "u",
+      "h": "う",
+      "k": "ウ"
+    },
+    {
+      "id": "kana-e",
+      "romaji": "e",
+      "h": "え",
+      "k": "エ"
+    },
+    {
+      "id": "kana-o",
+      "romaji": "o",
+      "h": "お",
+      "k": "オ"
+    },
+    {
+      "id": "kana-ka",
+      "romaji": "ka",
+      "h": "か",
+      "k": "カ"
+    },
+    {
+      "id": "kana-ki",
+      "romaji": "ki",
+      "h": "き",
+      "k": "キ"
+    },
+    {
+      "id": "kana-ku",
+      "romaji": "ku",
+      "h": "く",
+      "k": "ク"
+    },
+    {
+      "id": "kana-ke",
+      "romaji": "ke",
+      "h": "け",
+      "k": "ケ"
+    },
+    {
+      "id": "kana-ko",
+      "romaji": "ko",
+      "h": "こ",
+      "k": "コ"
+    },
+    {
+      "id": "kana-sa",
+      "romaji": "sa",
+      "h": "さ",
+      "k": "サ"
+    },
+    {
+      "id": "kana-shi",
+      "romaji": "shi",
+      "h": "し",
+      "k": "シ"
+    },
+    {
+      "id": "kana-su",
+      "romaji": "su",
+      "h": "す",
+      "k": "ス"
+    },
+    {
+      "id": "kana-se",
+      "romaji": "se",
+      "h": "せ",
+      "k": "セ"
+    },
+    {
+      "id": "kana-so",
+      "romaji": "so",
+      "h": "そ",
+      "k": "ソ"
+    },
+    {
+      "id": "kana-ta",
+      "romaji": "ta",
+      "h": "た",
+      "k": "タ"
+    },
+    {
+      "id": "kana-chi",
+      "romaji": "chi",
+      "h": "ち",
+      "k": "チ"
+    },
+    {
+      "id": "kana-tsu",
+      "romaji": "tsu",
+      "h": "つ",
+      "k": "ツ"
+    },
+    {
+      "id": "kana-te",
+      "romaji": "te",
+      "h": "て",
+      "k": "テ"
+    },
+    {
+      "id": "kana-to",
+      "romaji": "to",
+      "h": "と",
+      "k": "ト"
+    },
+    {
+      "id": "kana-na",
+      "romaji": "na",
+      "h": "な",
+      "k": "ナ"
+    },
+    {
+      "id": "kana-ni",
+      "romaji": "ni",
+      "h": "に",
+      "k": "ニ"
+    },
+    {
+      "id": "kana-nu",
+      "romaji": "nu",
+      "h": "ぬ",
+      "k": "ヌ"
+    },
+    {
+      "id": "kana-ne",
+      "romaji": "ne",
+      "h": "ね",
+      "k": "ネ"
+    },
+    {
+      "id": "kana-no",
+      "romaji": "no",
+      "h": "の",
+      "k": "ノ"
+    },
+    {
+      "id": "kana-ha",
+      "romaji": "ha",
+      "h": "は",
+      "k": "ハ"
+    },
+    {
+      "id": "kana-hi",
+      "romaji": "hi",
+      "h": "ひ",
+      "k": "ヒ"
+    },
+    {
+      "id": "kana-fu",
+      "romaji": "fu",
+      "h": "ふ",
+      "k": "フ"
+    },
+    {
+      "id": "kana-he",
+      "romaji": "he",
+      "h": "へ",
+      "k": "ヘ"
+    },
+    {
+      "id": "kana-ho",
+      "romaji": "ho",
+      "h": "ほ",
+      "k": "ホ"
+    },
+    {
+      "id": "kana-ma",
+      "romaji": "ma",
+      "h": "ま",
+      "k": "マ"
+    },
+    {
+      "id": "kana-mi",
+      "romaji": "mi",
+      "h": "み",
+      "k": "ミ"
+    },
+    {
+      "id": "kana-mu",
+      "romaji": "mu",
+      "h": "む",
+      "k": "ム"
+    },
+    {
+      "id": "kana-me",
+      "romaji": "me",
+      "h": "め",
+      "k": "メ"
+    },
+    {
+      "id": "kana-mo",
+      "romaji": "mo",
+      "h": "も",
+      "k": "モ"
+    },
+    {
+      "id": "kana-ya",
+      "romaji": "ya",
+      "h": "や",
+      "k": "ヤ"
+    },
+    {
+      "id": "kana-yu",
+      "romaji": "yu",
+      "h": "ゆ",
+      "k": "ユ"
+    },
+    {
+      "id": "kana-yo",
+      "romaji": "yo",
+      "h": "よ",
+      "k": "ヨ"
+    },
+    {
+      "id": "kana-ra",
+      "romaji": "ra",
+      "h": "ら",
+      "k": "ラ"
+    },
+    {
+      "id": "kana-ri",
+      "romaji": "ri",
+      "h": "り",
+      "k": "リ"
+    },
+    {
+      "id": "kana-ru",
+      "romaji": "ru",
+      "h": "る",
+      "k": "ル"
+    },
+    {
+      "id": "kana-re",
+      "romaji": "re",
+      "h": "れ",
+      "k": "レ"
+    },
+    {
+      "id": "kana-ro",
+      "romaji": "ro",
+      "h": "ろ",
+      "k": "ロ"
+    },
+    {
+      "id": "kana-wa",
+      "romaji": "wa",
+      "h": "わ",
+      "k": "ワ"
+    },
+    {
+      "id": "kana-wo",
+      "romaji": "wo",
+      "h": "を",
+      "k": "ヲ"
+    },
+    {
+      "id": "kana-n",
+      "romaji": "n",
+      "h": "ん",
+      "k": "ン"
+    }
+  ],
+  "dakuten": [
+    {
+      "id": "kana-ga",
+      "romaji": "ga",
+      "h": "が",
+      "k": "ガ"
+    },
+    {
+      "id": "kana-gi",
+      "romaji": "gi",
+      "h": "ぎ",
+      "k": "ギ"
+    },
+    {
+      "id": "kana-gu",
+      "romaji": "gu",
+      "h": "ぐ",
+      "k": "グ"
+    },
+    {
+      "id": "kana-ge",
+      "romaji": "ge",
+      "h": "げ",
+      "k": "ゲ"
+    },
+    {
+      "id": "kana-go",
+      "romaji": "go",
+      "h": "ご",
+      "k": "ゴ"
+    },
+    {
+      "id": "kana-za",
+      "romaji": "za",
+      "h": "ざ",
+      "k": "ザ"
+    },
+    {
+      "id": "kana-ji",
+      "romaji": "ji",
+      "h": "じ",
+      "k": "ジ",
+      "alt": [
+        "zi"
+      ]
+    },
+    {
+      "id": "kana-zu",
+      "romaji": "zu",
+      "h": "ず",
+      "k": "ズ"
+    },
+    {
+      "id": "kana-ze",
+      "romaji": "ze",
+      "h": "ぜ",
+      "k": "ゼ"
+    },
+    {
+      "id": "kana-zo",
+      "romaji": "zo",
+      "h": "ぞ",
+      "k": "ゾ"
+    },
+    {
+      "id": "kana-da",
+      "romaji": "da",
+      "h": "だ",
+      "k": "ダ"
+    },
+    {
+      "id": "kana-di",
+      "romaji": "ji",
+      "h": "ぢ",
+      "k": "ヂ",
+      "alt": [
+        "di"
+      ]
+    },
+    {
+      "id": "kana-du",
+      "romaji": "zu",
+      "h": "づ",
+      "k": "ヅ",
+      "alt": [
+        "du"
+      ]
+    },
+    {
+      "id": "kana-de",
+      "romaji": "de",
+      "h": "で",
+      "k": "デ"
+    },
+    {
+      "id": "kana-do",
+      "romaji": "do",
+      "h": "ど",
+      "k": "ド"
+    },
+    {
+      "id": "kana-ba",
+      "romaji": "ba",
+      "h": "ば",
+      "k": "バ"
+    },
+    {
+      "id": "kana-bi",
+      "romaji": "bi",
+      "h": "び",
+      "k": "ビ"
+    },
+    {
+      "id": "kana-bu",
+      "romaji": "bu",
+      "h": "ぶ",
+      "k": "ブ"
+    },
+    {
+      "id": "kana-be",
+      "romaji": "be",
+      "h": "べ",
+      "k": "ベ"
+    },
+    {
+      "id": "kana-bo",
+      "romaji": "bo",
+      "h": "ぼ",
+      "k": "ボ"
+    },
+    {
+      "id": "kana-pa",
+      "romaji": "pa",
+      "h": "ぱ",
+      "k": "パ"
+    },
+    {
+      "id": "kana-pi",
+      "romaji": "pi",
+      "h": "ぴ",
+      "k": "ピ"
+    },
+    {
+      "id": "kana-pu",
+      "romaji": "pu",
+      "h": "ぷ",
+      "k": "プ"
+    },
+    {
+      "id": "kana-pe",
+      "romaji": "pe",
+      "h": "ぺ",
+      "k": "ペ"
+    },
+    {
+      "id": "kana-po",
+      "romaji": "po",
+      "h": "ぽ",
+      "k": "ポ"
+    }
+  ],
+  "yoon": [
+    {
+      "id": "kana-kya",
+      "romaji": "kya",
+      "h": "きゃ",
+      "k": "キャ"
+    },
+    {
+      "id": "kana-kyu",
+      "romaji": "kyu",
+      "h": "きゅ",
+      "k": "キュ"
+    },
+    {
+      "id": "kana-kyo",
+      "romaji": "kyo",
+      "h": "きょ",
+      "k": "キョ"
+    },
+    {
+      "id": "kana-sha",
+      "romaji": "sha",
+      "h": "しゃ",
+      "k": "シャ",
+      "alt": [
+        "sya"
+      ]
+    },
+    {
+      "id": "kana-shu",
+      "romaji": "shu",
+      "h": "しゅ",
+      "k": "シュ",
+      "alt": [
+        "syu"
+      ]
+    },
+    {
+      "id": "kana-sho",
+      "romaji": "sho",
+      "h": "しょ",
+      "k": "ショ",
+      "alt": [
+        "syo"
+      ]
+    },
+    {
+      "id": "kana-cha",
+      "romaji": "cha",
+      "h": "ちゃ",
+      "k": "チャ",
+      "alt": [
+        "tya"
+      ]
+    },
+    {
+      "id": "kana-chu",
+      "romaji": "chu",
+      "h": "ちゅ",
+      "k": "チュ",
+      "alt": [
+        "tyu"
+      ]
+    },
+    {
+      "id": "kana-cho",
+      "romaji": "cho",
+      "h": "ちょ",
+      "k": "チョ",
+      "alt": [
+        "tyo"
+      ]
+    },
+    {
+      "id": "kana-nya",
+      "romaji": "nya",
+      "h": "にゃ",
+      "k": "ニャ"
+    },
+    {
+      "id": "kana-nyu",
+      "romaji": "nyu",
+      "h": "にゅ",
+      "k": "ニュ"
+    },
+    {
+      "id": "kana-nyo",
+      "romaji": "nyo",
+      "h": "にょ",
+      "k": "ニョ"
+    },
+    {
+      "id": "kana-hya",
+      "romaji": "hya",
+      "h": "ひゃ",
+      "k": "ヒャ"
+    },
+    {
+      "id": "kana-hyu",
+      "romaji": "hyu",
+      "h": "ひゅ",
+      "k": "ヒュ"
+    },
+    {
+      "id": "kana-hyo",
+      "romaji": "hyo",
+      "h": "ひょ",
+      "k": "ヒョ"
+    },
+    {
+      "id": "kana-mya",
+      "romaji": "mya",
+      "h": "みゃ",
+      "k": "ミャ"
+    },
+    {
+      "id": "kana-myu",
+      "romaji": "myu",
+      "h": "みゅ",
+      "k": "ミュ"
+    },
+    {
+      "id": "kana-myo",
+      "romaji": "myo",
+      "h": "みょ",
+      "k": "ミョ"
+    },
+    {
+      "id": "kana-rya",
+      "romaji": "rya",
+      "h": "りゃ",
+      "k": "リャ"
+    },
+    {
+      "id": "kana-ryu",
+      "romaji": "ryu",
+      "h": "りゅ",
+      "k": "リュ"
+    },
+    {
+      "id": "kana-ryo",
+      "romaji": "ryo",
+      "h": "りょ",
+      "k": "リョ"
+    },
+    {
+      "id": "kana-gya",
+      "romaji": "gya",
+      "h": "ぎゃ",
+      "k": "ギャ"
+    },
+    {
+      "id": "kana-gyu",
+      "romaji": "gyu",
+      "h": "ぎゅ",
+      "k": "ギュ"
+    },
+    {
+      "id": "kana-gyo",
+      "romaji": "gyo",
+      "h": "ぎょ",
+      "k": "ギョ"
+    },
+    {
+      "id": "kana-ja",
+      "romaji": "ja",
+      "h": "じゃ",
+      "k": "ジャ",
+      "alt": [
+        "jya",
+        "zya"
+      ]
+    },
+    {
+      "id": "kana-ju",
+      "romaji": "ju",
+      "h": "じゅ",
+      "k": "ジュ",
+      "alt": [
+        "jyu",
+        "zyu"
+      ]
+    },
+    {
+      "id": "kana-jo",
+      "romaji": "jo",
+      "h": "じょ",
+      "k": "ジョ",
+      "alt": [
+        "jyo",
+        "zyo"
+      ]
+    },
+    {
+      "id": "kana-bya",
+      "romaji": "bya",
+      "h": "びゃ",
+      "k": "ビャ"
+    },
+    {
+      "id": "kana-byu",
+      "romaji": "byu",
+      "h": "びゅ",
+      "k": "ビュ"
+    },
+    {
+      "id": "kana-byo",
+      "romaji": "byo",
+      "h": "びょ",
+      "k": "ビョ"
+    },
+    {
+      "id": "kana-pya",
+      "romaji": "pya",
+      "h": "ぴゃ",
+      "k": "ピャ"
+    },
+    {
+      "id": "kana-pyu",
+      "romaji": "pyu",
+      "h": "ぴゅ",
+      "k": "ピュ"
+    },
+    {
+      "id": "kana-pyo",
+      "romaji": "pyo",
+      "h": "ぴょ",
+      "k": "ピョ"
+    }
+  ]
+}

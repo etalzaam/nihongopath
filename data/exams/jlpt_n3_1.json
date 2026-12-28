@@ -1,0 +1,85 @@
+{
+  "exam_id": "jlpt-n3-sample",
+  "exam_type": "JLPT_N3",
+  "title": "Mini Sampel JLPT N3",
+  "total_time_minutes": 140,
+  "passing_score": 95,
+  "max_score": 180,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Gengo Chishiki (Huruf, Kosakata & Tata Bahasa)",
+      "time_minutes": 30,
+      "questions": [
+        {
+          "q_id": "n3-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "メールを送る前に、まちがいがないか もう一度 (　　) してください。",
+          "options": [
+            "解決",
+            "確認",
+            "変更",
+            "決定"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Memeriksa/memastikan tidak ada kesalahan sebelum mengirim email adalah 確認 (かくにん)."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Dokkai (Membaca)",
+      "time_minutes": 70,
+      "questions": [
+        {
+          "q_id": "n3-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca paragraf singkat berikut lalu jawab pertanyaannya.",
+          "passage": "最近、スマートフォンで簡単にニュースが読めるようになったおかげで、紙の新聞を読む人が減っている。しかし、新聞には自分が普段興味を持たない分野の記事も目に入りやすいという良さがある。便利な道具が増えたからといって、古いものがすべて不要になるわけではない。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "筆者が最も言いたいことは何ですか。",
+          "options": [
+            "スマートフォンより紙の新聞のほうが便利だ。",
+            "紙の新聞はもう必要なくなっている。",
+            "便利なものが増えても、古いものにはそれなりの良さがある。",
+            "若い人はニュースに興味を持たなくなっている。"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Kalimat penutup menegaskan bahwa bertambahnya alat praktis bukan berarti hal lama menjadi tidak berguna (古いものがすべて不要になるわけではない)."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 40,
+      "questions": [
+        {
+          "q_id": "n3-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/n3_ck_01.mp3",
+          "audio_script": "会社で男の人と女の人が話しています。女の人はなぜ遅れましたか。\n女：すみません、遅くなりました。\n男：大丈夫？電車が止まったの？\n女：いいえ、電車は普通だったんですが、駅を出てから急に雨が降ってきて、傘を買いにコンビニに寄っていたんです。\n質問：女の人はなぜ遅れましたか。",
+          "prompt": "女の人はなぜ遅れましたか。",
+          "options": [
+            "電車が止まったから",
+            "寝坊したから",
+            "傘を買うためにコンビニに寄ったから",
+            "道に迷ったから"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Kereta berjalan normal, tetapi ia mampir ke minimarket untuk membeli payung karena tiba-tiba hujan."
+        }
+      ]
+    }
+  ]
+}

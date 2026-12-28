@@ -1,0 +1,85 @@
+{
+  "exam_id": "jlpt-n4-sample",
+  "exam_type": "JLPT_N4",
+  "title": "Mini Sampel JLPT N4",
+  "total_time_minutes": 115,
+  "passing_score": 90,
+  "max_score": 180,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji-Goi (Huruf & Kosakata)",
+      "time_minutes": 25,
+      "questions": [
+        {
+          "q_id": "n4-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih cara baca yang benar untuk Kanji yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "らいしゅうから 新しい 会社で <u>働きます</u>。",
+          "options": [
+            "うごきます",
+            "はたらきます",
+            "はこびます",
+            "あるきます"
+          ],
+          "answer_index": 1,
+          "explanation_id": "働きます (bekerja) dibaca はたらきます."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Bunpou & Dokkai (Tata Bahasa & Membaca)",
+      "time_minutes": 55,
+      "questions": [
+        {
+          "q_id": "n4-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca email berikut lalu pilih jawaban yang benar.",
+          "passage": "佐藤さんへ\n明日の会議のことですが、部長が急に大阪へ出張することになったので、会議は来週の月曜日に変更になりました。時間は同じ午後２時からです。よろしくお願いします。\n田中",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "会議は いつに なりましたか。",
+          "options": [
+            "明日の 午後２時",
+            "来週の 月曜日の 午前２時",
+            "来週の 月曜日の 午後２時",
+            "大阪で 行われる"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Rapat dipindah ke hari Senin minggu depan (来週の月曜日) pada jam yang sama yaitu pukul 14.00 (午後２時)."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 35,
+      "questions": [
+        {
+          "q_id": "n4-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/n4_ck_01.mp3",
+          "audio_script": "男の人と女の人が話しています。男の人はこれから何をしますか。\n男：あれ、かぎがない。さっきまでポケットに入っていたのに。\n女：会議室に忘れてきたんじゃない？\n男：あ、そうかもしれない。ちょっと見てくるよ。先に昼ごはんを食べていて。\n質問：男の人はこれから何をしますか。",
+          "prompt": "男の人はこれから何をしますか。",
+          "options": [
+            "昼ごはんを食べる",
+            "会議室へかぎを探しに行く",
+            "新しいかぎを買う",
+            "家に帰る"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Pria tersebut kehilangan kunci dan berkata akan pergi mengecek ke ruang rapat (ちょっと見てくるよ)."
+        }
+      ]
+    }
+  ]
+}

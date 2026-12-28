@@ -1,0 +1,85 @@
+{
+  "exam_id": "jlpt-n5-sample",
+  "exam_type": "JLPT_N5",
+  "title": "Mini Sampel JLPT N5",
+  "total_time_minutes": 90,
+  "passing_score": 80,
+  "max_score": 180,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji-Goi (Huruf & Kosakata)",
+      "time_minutes": 20,
+      "questions": [
+        {
+          "q_id": "n5-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih Kanji yang tepat untuk kata yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "あしたは <u>やすみ</u> です。",
+          "options": [
+            "体み",
+            "休み",
+            "木み",
+            "本み"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Kanji untuk やすみ (libur/istirahat) adalah 休み (radikal orang 亻 + pohon 木)."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Bunpou & Dokkai (Tata Bahasa & Membaca)",
+      "time_minutes": 40,
+      "questions": [
+        {
+          "q_id": "n5-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca pengumuman berikut lalu pilih jawaban yang tepat.",
+          "passage": "【おしらせ】\nらいしゅうの すいようび（１０日）は テストが あります。\nテストは ごぜん ９じ半 から １１じ まで です。\nえんぴつ と けしごむ を もってきて ください。\nじしょ は つかうことが できません。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "ただしい ものは どれですか。",
+          "options": [
+            "テストの とき、じしょを つかっても いいです。",
+            "テストは １０日の ごぜん ９じ半に はじまります。",
+            "テストは ごご １１じに おわります。",
+            "えんぴつは もってこなくても いいです。"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Di pengumuman tertulis ujian berlangsung tanggal 10 pukul 09.30 pagi (ごぜん ９じ半) sampai 11.00, pensil & penghapus wajib dibawa, dan kamus tidak boleh dipakai."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 30,
+      "questions": [
+        {
+          "q_id": "n5-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/n5_ck_01.mp3",
+          "audio_script": "女の人と男の人が話しています。男の人は何時に起きますか。\n女：たなかさんは毎日何時に起きますか。\n男：いつもは７時です。でも、日曜日は９時に起きます。\n女：そうですか。あしたは日曜日ですね。\n男：ええ、ですから９時に起きます。\n質問：男の人はあした何時に起きますか。",
+          "prompt": "男の人はあした何時に起きますか。",
+          "options": [
+            "６時",
+            "７時",
+            "８時",
+            "９時"
+          ],
+          "answer_index": 3,
+          "explanation_id": "Biasanya jam 7, tetapi besok hari Minggu sehingga ia bangun jam 9."
+        }
+      ]
+    }
+  ]
+}

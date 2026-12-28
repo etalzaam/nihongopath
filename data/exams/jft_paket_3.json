@@ -1,0 +1,164 @@
+{
+  "exam_id": "jft-basic-03",
+  "exam_type": "JFT_BASIC",
+  "title": "Simulasi JFT-Basic Paket 3 (Latihan Komprehensif)",
+  "total_time_minutes": 60,
+  "passing_score": 200,
+  "max_score": 250,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji to Goi (Huruf & Kosakata)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft3-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih cara baca yang benar untuk Kanji yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "あしもとに <u>注意</u> してください。",
+          "options": [
+            "ちゅい",
+            "ちゅうい",
+            "じゅうい",
+            "しゅうい"
+          ],
+          "answer_index": 1,
+          "explanation_id": "注意 (perhatian/hati-hati) dibaca ちゅうい dengan vokal panjang."
+        },
+        {
+          "q_id": "jft3-mg-02",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "かぜを ひきましたから、やっきょくで (　　) を かいます。",
+          "options": [
+            "くすり",
+            "きっぷ",
+            "さいふ",
+            "にもつ"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Saat masuk angin, membeli obat (くすり) di apotek (薬局)."
+        },
+        {
+          "q_id": "jft3-mg-03",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "としょかんで にほんごの ほんを (　　)。",
+          "options": [
+            "かしました",
+            "かりました",
+            "うりました",
+            "おしえました"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Di perpustakaan kita meminjam buku (借りました)."
+        }
+      ]
+    },
+    {
+      "section_id": "kaiwa_hyougen",
+      "name": "Kaiwa to Hyougen (Percakapan & Ungkapan)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft3-kh-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan dan pilih respons yang paling tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft3_kh_01.mp3",
+          "audio_script": "A: すみません、ちょっと 体調が 悪いので、きょうは 早退しても いいですか。\nB: (　　)。",
+          "prompt": "A: すみません、ちょっと 体調が 悪いので、きょうは 早退しても いいですか。\nB: (　　)。",
+          "options": [
+            "わかりました。お大事にしてください。",
+            "おめでとうございます。",
+            "いらっしゃいませ。",
+            "ただいま戻りました。"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Ketika rekan izin pulang cepat karena tidak enak badan, balasan yang tepat adalah 'Wakarimashita. Odaiji ni shite kudasai' (Semoga lekas sembuh)."
+        },
+        {
+          "q_id": "jft3-kh-02",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan dan pilih respons yang paling tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft3_kh_02.mp3",
+          "audio_script": "A: この荷物、重いですね。手伝いましょうか。\nB: (　　)。",
+          "prompt": "A: この荷物、重いですね。手伝いましょうか。\nB: (　　)。",
+          "options": [
+            "ありがとうございます。助かります。",
+            "いいえ、どういたしまして。",
+            "ごちそうさまでした。",
+            "おじゃまします。"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Menerima tawaran bantuan dengan sopan: 'Arigatou gozaimasu. Tasukarimasu' (Terima kasih, sangat terbantu)."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft3-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan di kantor lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft3_ck_01.mp3",
+          "audio_script": "男の人と女の人が話しています。女の人はこのあと何をしますか。\n男：アリさん、さっきの資料、コピーできましたか。\n女：あ、すみません。今コピー機が壊れていて、使えないんです。\n男：そうですか。じゃあ、２階のコピー機を使ってください。１０部お願いします。\n女：わかりました。すぐやってきます。\n質問：女の人はこのあと何をしますか。",
+          "prompt": "女の人はこのあと何をしますか。",
+          "options": [
+            "コピー機を修理する",
+            "２階で資料を１０部コピーする",
+            "資料をメールで送る",
+            "新しい紙を買いに行く"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Mesin fotokopi rusak, sehingga atasannya meminta memakai mesin di lantai 2 sebanyak 10 rangkap (２階のコピー機を使ってください。１０部お願いします)."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Dokkai (Membaca)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft3-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca pengumuman jadwal klinik berikut lalu jawab pertanyaannya.",
+          "passage": "【さくらクリニック しんさつじかん】\n月〜金：ごぜん 9:00〜12:00 / ごご 14:00〜18:00\n土：ごぜん 9:00〜12:00 のみ\n休み：日ようび・しゅくじつ\n※はじめて 来る 人は、ほけんしょう（保険証）を 持ってきて ください。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "土曜日の 午後３時に 病院へ 行きたいです。行くことができますか。",
+          "options": [
+            "はい、行けます。",
+            "いいえ、土曜日は午前中だけなので行けません。",
+            "はい、でも保険証が必要です。",
+            "いいえ、土曜日は一日中休みです。"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Hari Sabtu (土) hanya buka pagi hari pukul 09.00–12.00 (ごぜん 9:00〜12:00 のみ), sehingga jam 3 sore sudah tutup."
+        }
+      ]
+    }
+  ]
+}

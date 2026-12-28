@@ -1,0 +1,289 @@
+[
+  {
+    "id": "bunpou-n3-001",
+    "level": "N3",
+    "pattern": "〜ために (Tujuan / Penyebab)",
+    "meaning_id": "Demi / untuk ~ (tujuan) atau Karena ~ (penyebab)",
+    "connection": "KK bentuk kamus + ために | KB + のために",
+    "notes_id": "Untuk tujuan, subjek kalimat depan dan belakang harus sama dan merupakan aksi sadar.",
+    "examples": [
+      {
+        "jp": "N3に合格するために、毎日漢字を覚えています。",
+        "reading": "N3 に ごうかく する ため に、まいにち かんじ を おぼえています。",
+        "meaning_id": "Demi lulus N3, setiap hari saya menghafal kanji."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "にほんへ りゅうがく (　　) ために、アルバイトをしています。",
+        "options": [
+          "する",
+          "した",
+          "して",
+          "しよう"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Untuk menyatakan tujuan, gunakan kata kerja bentuk kamus + ために (留学するために)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-002",
+    "level": "N3",
+    "pattern": "〜ようにする",
+    "meaning_id": "Berusaha agar ~ / Membiasakan diri untuk ~",
+    "connection": "KK bentuk kamus / bentuk-Nai + ようにする",
+    "notes_id": "Menunjukkan usaha sadar secara terus-menerus untuk membangun kebiasaan.",
+    "examples": [
+      {
+        "jp": "毎日野菜を食べるようにしています。",
+        "reading": "まいにち やさい を たべる ように しています。",
+        "meaning_id": "Saya membiasakan diri makan sayur setiap hari."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "わすれない (　　)、メモをとるようにしています。",
+        "options": [
+          "ように",
+          "ために",
+          "ことに",
+          "ものに"
+        ],
+        "answer_index": 0,
+        "explanation_id": "忘れない (tidak lupa) adalah kondisi non-volisional, sehingga dipasangkan dengan ように."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-003",
+    "level": "N3",
+    "pattern": "〜ことになっている",
+    "meaning_id": "Sudah ditetapkan / aturannya adalah ~",
+    "connection": "KK bentuk kamus / bentuk-Nai + ことになっている",
+    "notes_id": "Dipakai untuk aturan perusahaan, sekolah, atau jadwal yang sudah disepakati pihak lain.",
+    "examples": [
+      {
+        "jp": "この工場ではヘルメットをかぶることになっています。",
+        "reading": "この こうじょう で は ヘルメット を かぶる こと に なっています。",
+        "meaning_id": "Di pabrik ini aturannya harus memakai helm."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "ここでは けいたいでんわを つかっては いけない (　　)。",
+        "options": [
+          "ことになっています",
+          "ことにしています",
+          "ようにしています",
+          "つもりです"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Aturan tempat umum dinyatakan dengan 〜ことになっています."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-004",
+    "level": "N3",
+    "pattern": "〜おかげで",
+    "meaning_id": "Berkat ~ (alasan dengan hasil positif)",
+    "connection": "KK/KS-i bentuk biasa + おかげで | KB + のおかげで | KS-na + なおかげで",
+    "notes_id": "Hanya dipakai untuk hasil yang baik/disyukuri. Untuk hasil buruk gunakan 〜せいで.",
+    "examples": [
+      {
+        "jp": "先生のおかげで、試験に合格できました。",
+        "reading": "せんせい の おかげ で、しけん に ごうかく できました。",
+        "meaning_id": "Berkat guru, saya bisa lulus ujian."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "ともだちが てつだってくれた (　　)、しごとが はやく おわりました。",
+        "options": [
+          "せいで",
+          "おかげで",
+          "のに",
+          "ために"
+        ],
+        "answer_index": 1,
+        "explanation_id": "Hasilnya positif (pekerjaan cepat selesai), sehingga menggunakan おかげで."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-005",
+    "level": "N3",
+    "pattern": "〜わけではない",
+    "meaning_id": "Bukan berarti ~",
+    "connection": "KK/KS-i bentuk biasa + わけではない | KS-na + なわけではない | KB + というわけではない",
+    "notes_id": "Menyangkal sebagian asumsi lawan bicara secara halus.",
+    "examples": [
+      {
+        "jp": "甘いものが嫌いなわけではありませんが、あまり食べません。",
+        "reading": "あまい もの が きらい な わけ で は ありません が、あまり たべません。",
+        "meaning_id": "Bukan berarti saya benci makanan manis, tapi saya jarang memakannya."
+      }
+    ],
+    "drills": [
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "にほんごが",
+          "___",
+          "___",
+          "★",
+          "___",
+          "ありません。"
+        ],
+        "fragments": [
+          "では",
+          "わけ",
+          "はなせない",
+          "まったく"
+        ],
+        "correct_order": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Urutan benar: にほんごが [まったく] [はなせない] [わけ] [では] ありません (Bukan berarti sama sekali tidak bisa berbahasa Jepang)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-006",
+    "level": "N3",
+    "pattern": "〜のに (Padahal)",
+    "meaning_id": "Padahal ~, tetapi ~",
+    "connection": "KK/KS-i bentuk biasa + のに | KB/KS-na + なのに",
+    "notes_id": "Mengandung nuansa kecewa, heran, atau hasil yang berlawanan dengan harapan.",
+    "examples": [
+      {
+        "jp": "一生懸命勉強したのに、試験に落ちてしまいました。",
+        "reading": "いっしょうけんめい べんきょう した のに、しけん に おちて しまいました。",
+        "meaning_id": "Padahal sudah belajar sungguh-sungguh, malah tidak lulus ujian."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "やくそく した (　　)、かれは きませんでした。",
+        "options": [
+          "のに",
+          "ので",
+          "から",
+          "ために"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Menunjukkan kekecewaan berlawanan dengan janji: 約束したのに."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-007",
+    "level": "N3",
+    "pattern": "〜うちに (Selagi / Sebelum berubah)",
+    "meaning_id": "Selagi ~ (lakukan sebelum keadaan berubah)",
+    "connection": "KK bentuk kamus / ている / ない + うちに | KS-i + うちに | KS-na + なうちに",
+    "notes_id": "Menekankan waktu yang tepat sebelum kondisi bagus berlalu.",
+    "examples": [
+      {
+        "jp": "熱いうちに食べてください。",
+        "reading": "あつい うち に たべて ください。",
+        "meaning_id": "Silakan makan selagi masih panas."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "あめが ふらない (　　)、かえりましょう。",
+        "options": [
+          "うちに",
+          "あとで",
+          "ながら",
+          "ばかり"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Selagi belum turun hujan (降らないうちに), mari pulang."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-008",
+    "level": "N3",
+    "pattern": "〜によって (Tergantung pada / Oleh / Dengan cara)",
+    "meaning_id": "Tergantung pada ~ / Disebabkan oleh ~",
+    "connection": "Kata Benda + によって / によっては",
+    "notes_id": "Sangat sering muncul di Dokkai N3 untuk menyatakan variasi antar orang/daerah atau penyebab.",
+    "examples": [
+      {
+        "jp": "国によって文化や習慣が違います。",
+        "reading": "くに に よって ぶんか や しゅうかん が ちがいます。",
+        "meaning_id": "Budaya dan kebiasaan berbeda tergantung negaranya."
+      }
+    ],
+    "drills": [
+      {
+        "type": "fill_blank",
+        "prompt": "ひと (　　) かんがえかたは ちがいます。",
+        "options": [
+          "によって",
+          "について",
+          "にとって",
+          "にくらべて"
+        ],
+        "answer_index": 0,
+        "explanation_id": "'Berbeda tergantung orangnya' menggunakan によって (人によって)."
+      }
+    ]
+  },
+  {
+    "id": "bunpou-n3-009",
+    "level": "N3",
+    "pattern": "〜はずだ (Seharusnya / Pasti berdasarkan alasan)",
+    "meaning_id": "Seharusnya ~ (keyakinan logis)",
+    "connection": "KK/KS-i bentuk biasa + はずだ | KS-na + なはずだ | KB + のはずだ",
+    "notes_id": "Menyatakan keyakinan kuat karena ada bukti atau jadwal jelas.",
+    "examples": [
+      {
+        "jp": "昨日メールを送ったので、もう届いているはずです。",
+        "reading": "きのう メール を おくった ので、もう とどいている はず です。",
+        "meaning_id": "Karena sudah dikirim kemarin, seharusnya emailnya sudah sampai."
+      }
+    ],
+    "drills": [
+      {
+        "type": "star_order",
+        "prompt_parts": [
+          "かれは",
+          "___",
+          "___",
+          "★",
+          "___",
+          "はずだ。"
+        ],
+        "fragments": [
+          "じょうず",
+          "にほんごが",
+          "１０ねんすんでいたから",
+          "な"
+        ],
+        "correct_order": [
+          2,
+          1,
+          0,
+          3
+        ],
+        "star_position_index": 2,
+        "explanation_id": "Urutan benar: かれは [１０ねんすんでいたから] [にほんごが] [じょうず] [な] はずだ."
+      }
+    ]
+  }
+]

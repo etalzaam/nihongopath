@@ -1,0 +1,164 @@
+{
+  "exam_id": "jft-basic-01",
+  "exam_type": "JFT_BASIC",
+  "title": "Simulasi JFT-Basic Paket 1 (Sampel)",
+  "total_time_minutes": 60,
+  "passing_score": 200,
+  "max_score": 250,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji to Goi (Huruf & Kosakata)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft1-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "あめが ふっていますから、(　　) を さします。",
+          "options": [
+            "くつ",
+            "かさ",
+            "かばん",
+            "めがね"
+          ],
+          "answer_index": 1,
+          "explanation_id": "かさ (payung) berpasangan dengan kata kerja さします (memakai payung) saat hujan."
+        }
+      ]
+    },
+    {
+      "section_id": "kaiwa_hyougen",
+      "name": "Kaiwa to Hyougen (Percakapan & Ungkapan)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft1-kh-01",
+          "question_type": "audio_choice",
+          "instruction": "Pilih ungkapan yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft1_kh_01.mp3",
+          "audio_script": "A: すみません、トイレはどこですか。\nB: (　　)。",
+          "prompt": "A: すみません、トイレはどこですか。\nB: (　　)。",
+          "options": [
+            "あちらですよ",
+            "いただきます",
+            "はじめまして",
+            "おやすみなさい"
+          ],
+          "answer_index": 0,
+          "explanation_id": "A menanyakan letak toilet, sehingga jawaban yang tepat adalah 'あちらですよ' (di sebelah sana)."
+        },
+        {
+          "q_id": "jft1-kh-02",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan dan pilih respons yang paling tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft1_kh_02.mp3",
+          "audio_script": "A: おさきに しつれいします。\nB: (　　)。",
+          "prompt": "A: おさきに しつれいします。\nB: (　　)。",
+          "options": [
+            "おつかれさまでした",
+            "いってらっしゃい",
+            "どういたしまして",
+            "ごちそうさまでした"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Saat rekan kerja pamit pulang lebih dulu ('Osaki ni shitsurei shimasu'), balasan standarnya adalah 'Otsukaresama deshita'."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft1-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft1_ck_01.mp3",
+          "audio_script": "女：すみません、この電車は新宿に行きますか。\n男：いいえ、新宿には行きません。次の電車に乗ってください。\n質問：この電車は新宿に行きますか。",
+          "prompt": "この電車は新宿に行きますか。",
+          "options": [
+            "はい、行きます",
+            "いいえ、行きません",
+            "わかりません",
+            "次の駅で降ります"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Laki-laki menjawab 'いいえ、新宿には行きません' (tidak, kereta ini tidak ke Shinjuku) dan menyuruh naik kereta berikutnya."
+        },
+        {
+          "q_id": "jft1-ck-02",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft1_ck_02.mp3",
+          "audio_script": "男：すみません、会議は何時からですか。\n女：午後２時からです。\n男：場所は三階の会議室ですか。\n女：いいえ、二階の会議室です。\n質問：会議はどこでありますか。",
+          "prompt": "会議はどこでありますか。",
+          "options": [
+            "一階の会議室",
+            "二階の会議室",
+            "三階の会議室",
+            "食堂"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Saat ditanya apakah di lantai 3, perempuan menjawab 'いいえ、二階の会議室です' (bukan, di ruang rapat lantai 2)."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Dokkai (Membaca)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft1-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca teks berikut lalu pilih jawaban yang tepat.",
+          "passage": "【お知らせ】\n図書館は 月曜日が 休みです。\n火曜日から 金曜日は 午前９時から 午後７時まで 開いています。\n土曜日と 日曜日は 午後５時に 閉まります。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "水曜日の 図書館は 何時まで 開いていますか。",
+          "options": [
+            "午後５時まで",
+            "午後７時まで",
+            "午前９時まで",
+            "休みです"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Selasa–Jumat buka pukul 09.00 sampai 19.00 (午後７時), sehingga hari Rabu tutup pukul 19.00."
+        },
+        {
+          "q_id": "jft1-dk-02",
+          "question_type": "reading_passage",
+          "instruction": "Baca teks berikut lalu pilih jawaban yang tepat.",
+          "passage": "田中さん\n\nあしたの 会議は 午後２時に 変わりました。前は 午後３時でした。\n場所は 同じ ３０１号室です。\n\n山田",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "あしたの 会議は 何時に 始まりますか。",
+          "options": [
+            "午後１時",
+            "午後２時",
+            "午後３時",
+            "午後４時"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Rapat berubah dari pukul 3 menjadi 午後２時 (pukul 2 siang)."
+        }
+      ]
+    }
+  ]
+}

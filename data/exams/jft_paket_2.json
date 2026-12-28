@@ -1,0 +1,128 @@
+{
+  "exam_id": "jft-basic-02",
+  "exam_type": "JFT_BASIC",
+  "title": "Simulasi JFT-Basic Paket 2 (Lengkap 4 Sesi)",
+  "total_time_minutes": 60,
+  "passing_score": 200,
+  "max_score": 250,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji to Goi (Huruf & Kosakata)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft2-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih cara baca yang benar untuk Kanji yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "あしたは <u>病院</u> へ いきます。",
+          "options": [
+            "びよういん",
+            "びょういん",
+            "べょういん",
+            "びょうえん"
+          ],
+          "answer_index": 1,
+          "explanation_id": "病院 (rumah sakit) dibaca びょういん (bedakan dengan 美容院 = びよういん / salon)."
+        },
+        {
+          "q_id": "jft2-mg-02",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "へやが くらいですから、(　　) を つけてください。",
+          "options": [
+            "でんき",
+            "てんき",
+            "げんき",
+            "えき"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Karena kamar gelap, nyalakan lampu/listrik (電気 = でんき)."
+        }
+      ]
+    },
+    {
+      "section_id": "kaiwa_hyougen",
+      "name": "Kaiwa to Hyougen (Percakapan & Ungkapan)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft2-kh-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan dan pilih respons yang paling tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft2_kh_01.mp3",
+          "audio_script": "A: すみません、この漢字の読み方を教えていただけませんか。\nB: (　　)。",
+          "prompt": "A: すみません、この漢字の読み方を教えていただけませんか。\nB: (　　)。",
+          "options": [
+            "いいですよ。これは『あんしん』と読みます。",
+            "こちらこそ、よろしくお願いします。",
+            "どういたしまして。",
+            "お大事に。"
+          ],
+          "answer_index": 0,
+          "explanation_id": "A meminta tolong diajarkan cara baca kanji, sehingga jawaban yang tepat adalah menyanggupi dan memberi tahu cara bacanya."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft2-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan pengumuman di tempat kerja lalu pilih jawaban yang tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/jft2_ck_01.mp3",
+          "audio_script": "工場の人が話しています。明日、みんなは何時に集まりますか。\n男：えー、連絡です。明日はいつもより３０分早く仕事を始めます。いつもは８時半に集まりますが、明日は８時に来てください。遅れないようにしてください。\n質問：明日、みんなは何時に集まりますか。",
+          "prompt": "明日、みんなは何時に集まりますか。",
+          "options": [
+            "７時半",
+            "８時",
+            "８時半",
+            "９時"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Biasanya berkumpul jam 8:30, tapi besok 30 menit lebih awal yaitu jam 8:00 (８時)."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Dokkai (Membaca)",
+      "time_minutes": 15,
+      "questions": [
+        {
+          "q_id": "jft2-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca memo di ruang istirahat berikut lalu jawab pertanyaannya.",
+          "passage": "【きゅうけいしつ の ルール】\n・ここで 食べたり 飲んだり しても いいです。\n・ゴミは もえるゴミ と ペットボトル に わけて すててください。\n・さいごに 出る 人は、エアコン と でんき を けしてください。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "さいごに 出る 人は 何を しなければなりませんか。",
+          "options": [
+            "ゴミを 持って帰る",
+            "エアコンと でんきを けす",
+            "食べ物を 冷蔵庫に 入れる",
+            "まどを あける"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Di poin terakhir tertulis orang yang keluar paling akhir harus mematikan AC dan lampu (エアコンとでんきをけしてください)."
+        }
+      ]
+    }
+  ]
+}

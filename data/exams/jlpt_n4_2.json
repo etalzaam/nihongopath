@@ -1,0 +1,103 @@
+{
+  "exam_id": "jlpt-n4-02",
+  "exam_type": "JLPT_N4",
+  "title": "Simulasi JLPT N4 Paket 2",
+  "total_time_minutes": 115,
+  "passing_score": 90,
+  "max_score": 180,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Moji-Goi (Huruf & Kosakata)",
+      "time_minutes": 25,
+      "questions": [
+        {
+          "q_id": "n4-2-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih cara baca yang benar untuk Kanji yang digarisbawahi.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "にほんの せいかつは とても <u>便利</u> です。",
+          "options": [
+            "べんり",
+            "ふべん",
+            "しんせつ",
+            "たいせつ"
+          ],
+          "answer_index": 0,
+          "explanation_id": "便利 (praktis) dibaca べんり."
+        },
+        {
+          "q_id": "n4-2-mg-02",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "ねつが ありますから、きょうは 会社を (　　) と 思います。",
+          "options": [
+            "やすもう",
+            "やすんで",
+            "やすんだ",
+            "やすみ"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Bentuk volisional + と思います menyatakan niat/rencana (休もうと思います = bermaksud libur)."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Bunpou & Dokkai (Tata Bahasa & Membaca)",
+      "time_minutes": 55,
+      "questions": [
+        {
+          "q_id": "n4-2-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca pengumuman berikut lalu jawab pertanyaannya.",
+          "passage": "【図書館からのお知らせ】\n８月１３日から１５日まで、お盆休みのため図書館を閉めます。\n休みの間に返す予定の本は、入口の横にある「返却ポスト」に入れてください。\nCDやDVDは壊れやすいので、ポストに入れないで１６日以降にカウンターへ返してください。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "休みの間に借りていたDVDを返したいとき、どうしなければなりませんか。",
+          "options": [
+            "入口の横の返却ポストに入れる。",
+            "１３日までに必ず返す。",
+            "１６日以降にカウンターへ返す。",
+            "図書館のドアの前に置いておく。"
+          ],
+          "answer_index": 2,
+          "explanation_id": "CD dan DVD mudah rusak sehingga tidak boleh dimasukkan ke kotak pengembalian, melainkan dikembalikan ke konter mulai tanggal 16 (１６日以降にカウンターへ返してください)."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 35,
+      "questions": [
+        {
+          "q_id": "n4-2-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/n4_2_ck_01.mp3",
+          "audio_script": "男の人と女の人が週末の予定について話しています。二人は日曜日にどこへ行きますか。\n男：今度の日曜日、どこかへ遊びに行かない？\n女：いいね。天気予報だと日曜日は晴れだって。山に登るのはどう？\n男：うーん、先週ずっと残業で疲れているから、山はちょっと…。海を見ながらゆっくりしたいな。\n女：分かった。じゃあ、海沿いのカフェに行こうか。\n男：それ、いいね！そうしよう。\n質問：二人は日曜日にどこへ行きますか。",
+          "prompt": "二人は日曜日にどこへ行きますか。",
+          "options": [
+            "山へ登りに行く",
+            "海沿いのカフェへ行く",
+            "映画館へ行く",
+            "家でゆっくり休む"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Pria kelelahan karena lembur sehingga menolak naik gunung dan akhirnya sepakat pergi ke kafe pinggir pantai (海沿いのカフェ)."
+        }
+      ]
+    }
+  ]
+}

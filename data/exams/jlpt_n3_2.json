@@ -1,0 +1,103 @@
+{
+  "exam_id": "jlpt-n3-02",
+  "exam_type": "JLPT_N3",
+  "title": "Simulasi JLPT N3 Paket 2",
+  "total_time_minutes": 140,
+  "passing_score": 95,
+  "max_score": 180,
+  "sections": [
+    {
+      "section_id": "moji_goi",
+      "name": "Gengo Chishiki (Huruf, Kosakata & Tata Bahasa)",
+      "time_minutes": 30,
+      "questions": [
+        {
+          "q_id": "n3-2-mg-01",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih kata yang paling tepat untuk mengisi (　　).",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "困ったことがあったら、一人で悩まないでいつでも私に (　　) してください。",
+          "options": [
+            "報告",
+            "相談",
+            "予約",
+            "感謝"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Ketika mengalami kesulitan, jangan dipikir sendiri melainkan berkonsultasi (相談 = そうだん)."
+        },
+        {
+          "q_id": "n3-2-mg-02",
+          "question_type": "multiple_choice",
+          "instruction": "Pilih pola tata bahasa yang paling tepat.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "毎日３０分ジョギングしている (　　)、最近とても体調がいいです。",
+          "options": [
+            "せいで",
+            "おかげで",
+            "のに",
+            "わりに"
+          ],
+          "answer_index": 1,
+          "explanation_id": "Kondisi tubuh membaik adalah hasil positif, sehingga menggunakan おかげで."
+        }
+      ]
+    },
+    {
+      "section_id": "dokkai",
+      "name": "Dokkai (Membaca)",
+      "time_minutes": 70,
+      "questions": [
+        {
+          "q_id": "n3-2-dk-01",
+          "question_type": "reading_passage",
+          "instruction": "Baca teks berikut lalu pilih jawaban yang paling sesuai.",
+          "passage": "外国語を勉強するとき、単語や文法をたくさん覚えることはもちろん大切だ。しかし、完璧に話せるようになるまで誰とも話さないでいると、いつまでたっても上達しない。間違いを恐れずに、知っている言葉を使って実際に会話してみることが、上達への一番の近道なのではないだろうか。",
+          "image_url": null,
+          "audio_url": null,
+          "audio_script": null,
+          "prompt": "この文章で筆者が勧めていることは何ですか。",
+          "options": [
+            "単語や文法は覚えなくてもよい。",
+            "完璧に話せるようになってから会話をするべきだ。",
+            "間違いを恐れず、知っている言葉で実際に話してみること。",
+            "毎日一人で教科書の文章を暗記すること。"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Penulis menyarankan agar tidak takut salah dan langsung mempraktikkan percakapan memakai kosakata yang sudah diketahui sebagai jalan pintas terbaik."
+        }
+      ]
+    },
+    {
+      "section_id": "choukai",
+      "name": "Choukai (Mendengarkan)",
+      "time_minutes": 40,
+      "questions": [
+        {
+          "q_id": "n3-2-ck-01",
+          "question_type": "audio_choice",
+          "instruction": "Dengarkan percakapan lalu pilih jawaban yang benar.",
+          "passage": null,
+          "image_url": null,
+          "audio_url": "/assets/audio/n3_2_ck_01.mp3",
+          "audio_script": "会社で先輩と後輩が話しています。後輩はレポートをいつまでに提出しなければなりませんか。\n後輩：先輩、今週の金曜日までのレポートなんですが、データの確認に時間がかかっていて…。\n先輩：あ、実は会議が来週の水曜日に延期になったから、月曜日の朝までで大丈夫だよ。\n後輩：本当ですか！助かります。では、日曜日の夜までに仕上げて、月曜日の朝一番にお渡しします。\n質問：後輩はレポートをいつまでに提出しなければなりませんか。",
+          "prompt": "後輩はレポートをいつまでに提出しなければなりませんか。",
+          "options": [
+            "今週の金曜日",
+            "日曜日の夜",
+            "来週の月曜日の朝",
+            "来週の水曜日"
+          ],
+          "answer_index": 2,
+          "explanation_id": "Rapat diundur ke Rabu minggu depan, sehingga senior mengatakan batas pengumpulannya menjadi Senin pagi minggu depan (月曜日の朝までで大丈夫だよ)."
+        }
+      ]
+    }
+  ]
+}
