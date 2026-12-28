@@ -4385,5 +4385,1871 @@
         "example_id": "Pada hari pertama tahun baru toko-toko sering tutup."
       }
     ]
+  },
+  {
+    "id": "kanji-n4-141",
+    "level": "N4",
+    "kanji": "世",
+    "meaning_id": "Dunia / generasi",
+    "onyomi": [
+      "セイ",
+      "セ"
+    ],
+    "kunyomi": [
+      "よ"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "世界",
+        "reading": "せかい",
+        "meaning_id": "dunia",
+        "example_jp": "いつか世界中の国を旅行したいです。",
+        "example_reading": "いつか せかいじゅう の くに を りょこう したい です。",
+        "example_id": "Suatu hari saya ingin bepergian ke berbagai negara di seluruh dunia."
+      },
+      {
+        "jp": "お世話になる",
+        "reading": "おせわになる",
+        "meaning_id": "mendapat bantuan / bimbingan",
+        "example_jp": "先生にはいつもお世話になっています。",
+        "example_reading": "せんせい に は いつも おせわ に なって います。",
+        "example_id": "Saya selalu banyak dibantu oleh guru."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-142",
+    "level": "N4",
+    "kanji": "界",
+    "meaning_id": "Dunia / batas",
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "世界遺産",
+        "reading": "せかいいさん",
+        "meaning_id": "warisan dunia",
+        "example_jp": "日本には有名な世界遺産がたくさんあります。",
+        "example_reading": "にほん に は ゆうめいな せかいいさん が たくさん あります。",
+        "example_id": "Di Jepang terdapat banyak warisan dunia yang terkenal."
+      },
+      {
+        "jp": "世界のニュース",
+        "reading": "せかいのニュース",
+        "meaning_id": "berita dunia",
+        "example_jp": "毎朝、インターネットで世界のニュースを読みます。",
+        "example_reading": "まいあさ、インターネット で せかい の ニュース を よみます。",
+        "example_id": "Setiap pagi saya membaca berita dunia di internet."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-143",
+    "level": "N4",
+    "kanji": "都",
+    "meaning_id": "Ibu kota / metropolis",
+    "onyomi": [
+      "ト",
+      "ツ"
+    ],
+    "kunyomi": [
+      "みやこ"
+    ],
+    "stroke_count": 11,
+    "hyougen": [
+      {
+        "jp": "東京都",
+        "reading": "とうきょうと",
+        "meaning_id": "Metropolitan Tokyo",
+        "example_jp": "会社は東京都の真ん中にあります。",
+        "example_reading": "かいしゃ は とうきょうと の まんなか に あります。",
+        "example_id": "Perusahaan berada di tengah Metropolitan Tokyo."
+      },
+      {
+        "jp": "都合がいい",
+        "reading": "つごうがいい",
+        "meaning_id": "waktunya cocok / luang",
+        "example_jp": "来週の金曜日は都合がいいですか。",
+        "example_reading": "らいしゅう の きんようび は つごう が いい です か。",
+        "example_id": "Apakah hari Jumat minggu depan Anda ada waktu?"
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-144",
+    "level": "N4",
+    "kanji": "県",
+    "meaning_id": "Prefektur",
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "神奈川県",
+        "reading": "かながわけん",
+        "meaning_id": "Prefektur Kanagawa",
+        "example_jp": "友達は神奈川県に住んでいます。",
+        "example_reading": "ともだち は かながわけん に すんで います。",
+        "example_id": "Teman saya tinggal di Prefektur Kanagawa."
+      },
+      {
+        "jp": "県庁",
+        "reading": "けんちょう",
+        "meaning_id": "kantor pemerintahan prefektur",
+        "example_jp": "県庁の前でバスを降りました。",
+        "example_reading": "けんちょう の まえ で バス を おりました。",
+        "example_id": "Saya turun dari bus di depan kantor prefektur."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-145",
+    "level": "N4",
+    "kanji": "村",
+    "meaning_id": "Desa",
+    "onyomi": [
+      "ソン"
+    ],
+    "kunyomi": [
+      "むら"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "小さい村",
+        "reading": "ちいさいむら",
+        "meaning_id": "desa kecil",
+        "example_jp": "山の近くに静かで小さい村があります。",
+        "example_reading": "やま の ちかく に しずか で ちいさい むら が あります。",
+        "example_id": "Di dekat gunung ada desa kecil yang tenang."
+      },
+      {
+        "jp": "村の人",
+        "reading": "むらのひと",
+        "meaning_id": "penduduk desa",
+        "example_jp": "村の人たちはみんな親切でした。",
+        "example_reading": "むら の ひとたち は みんな しんせつ でした。",
+        "example_id": "Penduduk desa semuanya ramah."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-146",
+    "level": "N4",
+    "kanji": "島",
+    "meaning_id": "Pulau",
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "しま"
+    ],
+    "stroke_count": 10,
+    "hyougen": [
+      {
+        "jp": "美しい島",
+        "reading": "うつくしいしま",
+        "meaning_id": "pulau yang indah",
+        "example_jp": "船で海を渡って美しい島へ行きました。",
+        "example_reading": "ふね で うみ を わたって うつくしい しま へ いきました。",
+        "example_id": "Saya menyeberangi laut naik kapal pergi ke pulau yang indah."
+      },
+      {
+        "jp": "島国",
+        "reading": "しまぐに",
+        "meaning_id": "negara kepulauan",
+        "example_jp": "インドネシアも日本も島国です。",
+        "example_reading": "インドネシア も にほん も しまぐに です。",
+        "example_id": "Baik Indonesia maupun Jepang adalah negara kepulauan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-147",
+    "level": "N4",
+    "kanji": "橋",
+    "meaning_id": "Jembatan",
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "はし"
+    ],
+    "stroke_count": 16,
+    "hyougen": [
+      {
+        "jp": "橋を渡る",
+        "reading": "はしをわたる",
+        "meaning_id": "menyeberangi jembatan",
+        "example_jp": "この長い橋を渡ると左に銀行があります。",
+        "example_reading": "この ながい はし を わたる と ひだり に ぎんこう が あります。",
+        "example_id": "Setelah menyeberangi jembatan panjang ini, ada bank di sebelah kiri."
+      },
+      {
+        "jp": "大きい橋",
+        "reading": "おおきいはし",
+        "meaning_id": "jembatan besar",
+        "example_jp": "川の上に大きい橋を建てています。",
+        "example_reading": "かわ の うえ に おおきい はし を たてて います。",
+        "example_id": "Sedang dibangun jembatan besar di atas sungai."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-148",
+    "level": "N4",
+    "kanji": "門",
+    "meaning_id": "Gerbang",
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "かど"
+    ],
+    "stroke_count": 8,
+    "hyougen": [
+      {
+        "jp": "学校の門",
+        "reading": "がっこうのもん",
+        "meaning_id": "gerbang sekolah",
+        "example_jp": "朝、学校の門の前で友達と会いました。",
+        "example_reading": "あさ、がっこう の もん の まえ で ともだち と あいました。",
+        "example_id": "Pagi tadi saya bertemu teman di depan gerbang sekolah."
+      },
+      {
+        "jp": "専門",
+        "reading": "せんもん",
+        "meaning_id": "bidang keahlian / jurusan",
+        "example_jp": "大学での専門はコンピューターです。",
+        "example_reading": "だいがく で の せんもん は コンピューター です。",
+        "example_id": "Jurusan saya di universitas adalah komputer."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-149",
+    "level": "N4",
+    "kanji": "庭",
+    "meaning_id": "Halaman / taman rumah",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "にわ"
+    ],
+    "stroke_count": 10,
+    "hyougen": [
+      {
+        "jp": "家の庭",
+        "reading": "いえのにわ",
+        "meaning_id": "halaman rumah",
+        "example_jp": "家の庭にきれいな花がたくさん咲いています。",
+        "example_reading": "いえ の にわ に きれいな はな が たくさん さいて います。",
+        "example_id": "Di halaman rumah banyak bunga indah yang sedang mekar."
+      },
+      {
+        "jp": "家庭",
+        "reading": "かてい",
+        "meaning_id": "rumah tangga / keluarga",
+        "example_jp": "彼女は明るい家庭で育ちました。",
+        "example_reading": "かのじょ は あかるい かてい で そだちました。",
+        "example_id": "Dia tumbuh di keluarga yang ceria."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-150",
+    "level": "N4",
+    "kanji": "地",
+    "meaning_id": "Tanah / bumi / tempat",
+    "onyomi": [
+      "チ",
+      "ジ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 6,
+    "hyougen": [
+      {
+        "jp": "地下鉄",
+        "reading": "ちかてつ",
+        "meaning_id": "kereta bawah tanah",
+        "example_jp": "駅まで地下鉄に乗って行きます。",
+        "example_reading": "えき まで ちかてつ に のって いきます。",
+        "example_id": "Saya pergi ke stasiun naik kereta bawah tanah."
+      },
+      {
+        "jp": "地震",
+        "reading": "じしん",
+        "meaning_id": "gempa bumi",
+        "example_jp": "昨夜、少し大きい地震がありました。",
+        "example_reading": "ゆうべ、すこし おおきい じしん が ありました。",
+        "example_id": "Tadi malam terjadi gempa bumi yang agak besar."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-151",
+    "level": "N4",
+    "kanji": "図",
+    "meaning_id": "Gambar / peta / bagan",
+    "onyomi": [
+      "ズ",
+      "ト"
+    ],
+    "kunyomi": [
+      "はか(る)"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "地図",
+        "reading": "ちず",
+        "meaning_id": "peta",
+        "example_jp": "スマホの地図を見ながら歩いています。",
+        "example_reading": "スマホ の ちず を みながら あるいて います。",
+        "example_id": "Saya berjalan sambil melihat peta di ponsel."
+      },
+      {
+        "jp": "図書室",
+        "reading": "としょしつ",
+        "meaning_id": "ruang perpustakaan",
+        "example_jp": "昼休みは図書室で静かに本を読みます。",
+        "example_reading": "ひるやすみ は としょしつ で しずか に ほん を よみます。",
+        "example_id": "Saat istirahat siang saya membaca buku dengan tenang di ruang perpustakaan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-152",
+    "level": "N4",
+    "kanji": "堂",
+    "meaning_id": "Aula / balai / ruang makan",
+    "onyomi": [
+      "ドウ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 11,
+    "hyougen": [
+      {
+        "jp": "食堂",
+        "reading": "しょくどう",
+        "meaning_id": "kantin / ruang makan",
+        "example_jp": "毎日、会社の食堂で昼ご飯を食べます。",
+        "example_reading": "まいにち、かいしゃ の しょくどう で ひるごはん を たべます。",
+        "example_id": "Setiap hari saya makan siang di kantin perusahaan."
+      },
+      {
+        "jp": "講堂",
+        "reading": "こうどう",
+        "meaning_id": "auditorium / aula",
+        "example_jp": "卒業式は学校の講堂で行われます。",
+        "example_reading": "そつぎょうしき は がっこう の こうどう で おこなわれます。",
+        "example_id": "Upacara kelulusan diselenggarakan di aula sekolah."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-153",
+    "level": "N4",
+    "kanji": "銀",
+    "meaning_id": "Perak / bank",
+    "onyomi": [
+      "ギン"
+    ],
+    "kunyomi": [],
+    "stroke_count": 14,
+    "hyougen": [
+      {
+        "jp": "銀行",
+        "reading": "ぎんこう",
+        "meaning_id": "bank",
+        "example_jp": "昼休みに銀行でお金を下ろしました。",
+        "example_reading": "ひるやすみ に ぎんこう で おかね を おろしました。",
+        "example_id": "Saat istirahat siang saya menarik uang di bank."
+      },
+      {
+        "jp": "銀色",
+        "reading": "ぎんいろ",
+        "meaning_id": "warna perak",
+        "example_jp": "あの銀色の自転車が私のものです。",
+        "example_reading": "あの ぎんいろ の じてんしゃ が わたし の もの です。",
+        "example_id": "Sepeda berwarna perak itu milik saya."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-154",
+    "level": "N4",
+    "kanji": "業",
+    "meaning_id": "Pekerjaan / industri / pelajaran",
+    "onyomi": [
+      "ギョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "わざ"
+    ],
+    "stroke_count": 13,
+    "hyougen": [
+      {
+        "jp": "授業",
+        "reading": "じゅぎょう",
+        "meaning_id": "kelas / pelajaran",
+        "example_jp": "日本語の授業は九時から始まります。",
+        "example_reading": "にほんご の じゅぎょう は くじ から はじまります。",
+        "example_id": "Kelas bahasa Jepang dimulai pukul sembilan."
+      },
+      {
+        "jp": "残業",
+        "reading": "ざんぎょう",
+        "meaning_id": "lembur",
+        "example_jp": "今週は忙しくて毎日残業しています。",
+        "example_reading": "こんしゅう は いそがしくて まいにち ざんぎょう して います。",
+        "example_id": "Minggu ini sibuk sehingga saya lembur setiap hari."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-155",
+    "level": "N4",
+    "kanji": "産",
+    "meaning_id": "Menghasilkan / produk / lahir",
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "う(む)",
+      "う(まれる)"
+    ],
+    "stroke_count": 11,
+    "hyougen": [
+      {
+        "jp": "お土産",
+        "reading": "おみやげ",
+        "meaning_id": "oleh-oleh",
+        "example_jp": "旅行のあとで友達にお土産をあげました。",
+        "example_reading": "りょこう の あと で ともだち に おみやげ を あげました。",
+        "example_id": "Setelah berwisata saya memberikan oleh-oleh kepada teman."
+      },
+      {
+        "jp": "産業",
+        "reading": "さんぎょう",
+        "meaning_id": "industri",
+        "example_jp": "この町では自動車産業が盛んです。",
+        "example_reading": "この まち で は じどうしゃさんぎょう が さかん です。",
+        "example_id": "Di kota ini industri otomotif berkembang pesat."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-156",
+    "level": "N4",
+    "kanji": "紙",
+    "meaning_id": "Kertas",
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "かみ"
+    ],
+    "stroke_count": 10,
+    "hyougen": [
+      {
+        "jp": "手紙",
+        "reading": "てがみ",
+        "meaning_id": "surat",
+        "example_jp": "国の両親に長い手紙を書きました。",
+        "example_reading": "くに の りょうしん に ながい てがみ を かきました。",
+        "example_id": "Saya menulis surat panjang kepada kedua orang tua di negara asal."
+      },
+      {
+        "jp": "白い紙",
+        "reading": "しろいかみ",
+        "meaning_id": "kertas putih",
+        "example_jp": "この白い紙に名前と住所を書いてください。",
+        "example_reading": "この しろい かみ に なまえ と じゅうしょ を かいて ください。",
+        "example_id": "Tolong tulis nama dan alamat di kertas putih ini."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-157",
+    "level": "N4",
+    "kanji": "服",
+    "meaning_id": "Pakaian / baju",
+    "onyomi": [
+      "フク"
+    ],
+    "kunyomi": [],
+    "stroke_count": 8,
+    "hyougen": [
+      {
+        "jp": "洋服",
+        "reading": "ようふく",
+        "meaning_id": "pakaian (gaya Barat)",
+        "example_jp": "デパートで冬用の洋服を買いました。",
+        "example_reading": "デパート で ふゆよう の ようふく を かいました。",
+        "example_id": "Saya membeli pakaian musim dingin di mal."
+      },
+      {
+        "jp": "制服",
+        "reading": "せいふく",
+        "meaning_id": "seragam",
+        "example_jp": "仕事中は会社の制服を着ています。",
+        "example_reading": "しごとちゅう は かいしゃ の せいふく を きて います。",
+        "example_id": "Saat bekerja saya mengenakan seragam perusahaan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-158",
+    "level": "N4",
+    "kanji": "洋",
+    "meaning_id": "Barat / samudra",
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "洋食",
+        "reading": "ようしょく",
+        "meaning_id": "makanan Barat",
+        "example_jp": "和食も好きですが、たまに洋食も食べます。",
+        "example_reading": "わしょく も すき です が、たまに ようしょく も たべます。",
+        "example_id": "Saya suka masakan Jepang, tetapi sesekali juga makan makanan Barat."
+      },
+      {
+        "jp": "太平洋",
+        "reading": "たいへいよう",
+        "meaning_id": "Samudra Pasifik",
+        "example_jp": "日本の東には広い太平洋があります。",
+        "example_reading": "にほん の ひがし に は ひろい たいへいよう が あります。",
+        "example_id": "Di sebelah timur Jepang terdapat Samudra Pasifik yang luas."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-159",
+    "level": "N4",
+    "kanji": "品",
+    "meaning_id": "Barang / produk / kualitas",
+    "onyomi": [
+      "ヒン"
+    ],
+    "kunyomi": [
+      "しな"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "品物",
+        "reading": "しなもの",
+        "meaning_id": "barang dagangan / barang",
+        "example_jp": "この店はいい品物が安く買えます。",
+        "example_reading": "この みせ は いい しなもの が やすく かえます。",
+        "example_id": "Di toko ini barang berkualitas bagus bisa dibeli dengan murah."
+      },
+      {
+        "jp": "製品",
+        "reading": "せいひん",
+        "meaning_id": "produk buatan pabrik",
+        "example_jp": "この工場では安全な製品を作っています。",
+        "example_reading": "この こうじょう で は あんぜんな せいひん を つくって います。",
+        "example_id": "Di pabrik ini dibuat produk yang aman."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-160",
+    "level": "N4",
+    "kanji": "台",
+    "meaning_id": "Meja / dudukan / satuan mesin",
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "台風",
+        "reading": "たいふう",
+        "meaning_id": "topan",
+        "example_jp": "明日、大きい台風が来るそうです。",
+        "example_reading": "あした、おおきい たいふう が くる そう です。",
+        "example_id": "Katanya besok akan datang topan besar."
+      },
+      {
+        "jp": "二台",
+        "reading": "にだい",
+        "meaning_id": "dua unit (mesin/kendaraan)",
+        "example_jp": "うちに自転車が二台あります。",
+        "example_reading": "うち に じてんしゃ が にだい あります。",
+        "example_id": "Di rumah ada dua unit sepeda."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-161",
+    "level": "N4",
+    "kanji": "度",
+    "meaning_id": "Derajat / kali / tingkat",
+    "onyomi": [
+      "ド",
+      "ト",
+      "タク"
+    ],
+    "kunyomi": [
+      "たび"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "今度",
+        "reading": "こんど",
+        "meaning_id": "lain kali / kali ini",
+        "example_jp": "今度の土曜日に一緒に食事しましょう。",
+        "example_reading": "こんど の どようび に いっしょ に しょくじ しましょう。",
+        "example_id": "Ayo makan bersama hari Sabtu besok."
+      },
+      {
+        "jp": "もう一度",
+        "reading": "もういちど",
+        "meaning_id": "sekali lagi",
+        "example_jp": "すみません、もう一度言ってください。",
+        "example_reading": "すみません、もう いちど いって ください。",
+        "example_id": "Maaf, tolong ucapkan sekali lagi."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-162",
+    "level": "N4",
+    "kanji": "回",
+    "meaning_id": "Kali / berputar",
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [
+      "まわ(る)",
+      "まわ(す)"
+    ],
+    "stroke_count": 6,
+    "hyougen": [
+      {
+        "jp": "一回",
+        "reading": "いっかい",
+        "meaning_id": "satu kali",
+        "example_jp": "この薬は一日に一回飲んでください。",
+        "example_reading": "この くすり は いちにち に いっかい のんで ください。",
+        "example_id": "Obat ini silakan diminum satu kali sehari."
+      },
+      {
+        "jp": "何回",
+        "reading": "なんかい",
+        "meaning_id": "berapa kali",
+        "example_jp": "日本へ何回行ったことがありますか。",
+        "example_reading": "にほん へ なんかい いった こと が あります か。",
+        "example_id": "Sudah berapa kali Anda pernah pergi ke Jepang?"
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-163",
+    "level": "N4",
+    "kanji": "番",
+    "meaning_id": "Nomor / urutan / giliran",
+    "onyomi": [
+      "バン"
+    ],
+    "kunyomi": [],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "一番",
+        "reading": "いちばん",
+        "meaning_id": "paling / nomor satu",
+        "example_jp": "季節の中で秋が一番好きです。",
+        "example_reading": "きせつ の なか で あき が いちばん すき です。",
+        "example_id": "Di antara semua musim, saya paling suka musim gugur."
+      },
+      {
+        "jp": "交番",
+        "reading": "こうばん",
+        "meaning_id": "pos polisi",
+        "example_jp": "道が分からないので交番で聞きました。",
+        "example_reading": "みち が わからない ので こうばん で ききました。",
+        "example_id": "Karena tidak tahu jalan, saya bertanya di pos polisi."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-164",
+    "level": "N4",
+    "kanji": "号",
+    "meaning_id": "Nomor / tanda",
+    "onyomi": [
+      "ゴウ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "番号",
+        "reading": "ばんごう",
+        "meaning_id": "nomor",
+        "example_jp": "ここに電話番号を書いてください。",
+        "example_reading": "ここ に でんわばんごう を かいて ください。",
+        "example_id": "Tolong tulis nomor telepon di sini."
+      },
+      {
+        "jp": "信号",
+        "reading": "しんごう",
+        "meaning_id": "lampu lalu lintas",
+        "example_jp": "次の信号を右に曲がってください。",
+        "example_reading": "つぎ の しんごう を みぎ に まがって ください。",
+        "example_id": "Silakan belok kanan di lampu lalu lintas berikutnya."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-165",
+    "level": "N4",
+    "kanji": "線",
+    "meaning_id": "Garis / jalur kereta",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [],
+    "stroke_count": 15,
+    "hyougen": [
+      {
+        "jp": "山手線",
+        "reading": "やまのてせん",
+        "meaning_id": "Jalur Yamanote",
+        "example_jp": "東京駅から山手線に乗り換えます。",
+        "example_reading": "とうきょうえき から やまのてせん に のりかえます。",
+        "example_id": "Saya pindah ke Jalur Yamanote dari Stasiun Tokyo."
+      },
+      {
+        "jp": "線を引く",
+        "reading": "せんをひく",
+        "meaning_id": "menarik / membuat garis",
+        "example_jp": "大事な言葉の下に線を引きました。",
+        "example_reading": "だいじな ことば の した に せん を ひきました。",
+        "example_id": "Saya menggarisbawahi kata-kata yang penting."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-166",
+    "level": "N4",
+    "kanji": "京",
+    "meaning_id": "Ibu kota",
+    "onyomi": [
+      "キョウ",
+      "ケイ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 8,
+    "hyougen": [
+      {
+        "jp": "東京",
+        "reading": "とうきょう",
+        "meaning_id": "Tokyo",
+        "example_jp": "東京には人がとても多いです。",
+        "example_reading": "とうきょう に は ひと が とても おおい です。",
+        "example_id": "Di Tokyo ada sangat banyak orang."
+      },
+      {
+        "jp": "京都",
+        "reading": "きょうと",
+        "meaning_id": "Kyoto",
+        "example_jp": "京都には古いお寺がたくさんあります。",
+        "example_reading": "きょうと に は ふるい おてら が たくさん あります。",
+        "example_id": "Di Kyoto terdapat banyak kuil Buddha kuno."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-167",
+    "level": "N4",
+    "kanji": "民",
+    "meaning_id": "Rakyat / warga",
+    "onyomi": [
+      "ミン"
+    ],
+    "kunyomi": [
+      "たみ"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "市民",
+        "reading": "しみん",
+        "meaning_id": "warga kota",
+        "example_jp": "市民は無料でこの体育館が使えます。",
+        "example_reading": "しみん は むりょう で この たいいくかん が つかえます。",
+        "example_id": "Warga kota dapat menggunakan gedung olahraga ini secara gratis."
+      },
+      {
+        "jp": "国民",
+        "reading": "こくみん",
+        "meaning_id": "warga negara / rakyat",
+        "example_jp": "これは国民の大切な祝日です。",
+        "example_reading": "これ は こくみん の たいせつな しゅくじつ です。",
+        "example_id": "Ini adalah hari libur nasional yang penting bagi warga negara."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-168",
+    "level": "N4",
+    "kanji": "主",
+    "meaning_id": "Utama / pemilik / suami",
+    "onyomi": [
+      "シュ",
+      "ス"
+    ],
+    "kunyomi": [
+      "ぬし",
+      "おも"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "ご主人",
+        "reading": "ごしゅじん",
+        "meaning_id": "suami (orang lain)",
+        "example_jp": "ご主人は今、大阪に出張しています。",
+        "example_reading": "ごしゅじん は いま、おおさか に しゅっちょう して います。",
+        "example_id": "Suami Anda sekarang sedang perjalanan dinas ke Osaka."
+      },
+      {
+        "jp": "主な理由",
+        "reading": "おものりゆう",
+        "meaning_id": "alasan utama",
+        "example_jp": "日本へ来た主な理由は日本語の勉強です。",
+        "example_reading": "にほん へ きた おもな りゆう は にほんご の べんきょう です。",
+        "example_id": "Alasan utama datang ke Jepang adalah belajar bahasa Jepang."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-169",
+    "level": "N4",
+    "kanji": "者",
+    "meaning_id": "Orang / pelaku",
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "もの"
+    ],
+    "stroke_count": 8,
+    "hyougen": [
+      {
+        "jp": "医者",
+        "reading": "いしゃ",
+        "meaning_id": "dokter",
+        "example_jp": "体調が悪いので医者に相談します。",
+        "example_reading": "たいちょう が わるい ので いしゃ に そうだん します。",
+        "example_id": "Karena kondisi badan kurang baik, saya berkonsultasi ke dokter."
+      },
+      {
+        "jp": "若者",
+        "reading": "わかもの",
+        "meaning_id": "anak muda / pemuda",
+        "example_jp": "この歌は若者にとても人気があります。",
+        "example_reading": "この うた は わかもの に とても にんき が あります。",
+        "example_id": "Lagu ini sangat populer di kalangan anak muda."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-170",
+    "level": "N4",
+    "kanji": "代",
+    "meaning_id": "Generasi / menggantikan / biaya",
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "か(わる)",
+      "よ"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "時代",
+        "reading": "じだい",
+        "meaning_id": "era / zaman",
+        "example_jp": "学生時代に一番楽しかった思い出は何ですか。",
+        "example_reading": "がくせいじだい に いちばん たのしかった おもいで は なん です か。",
+        "example_id": "Apa kenangan paling menyenangkan saat masa pelajar?"
+      },
+      {
+        "jp": "食事代",
+        "reading": "しょくじだい",
+        "meaning_id": "biaya makan",
+        "example_jp": "食事代はみんなで分けて払いました。",
+        "example_reading": "しょくじだい は みんな で わけて はらいました。",
+        "example_id": "Biaya makan kami bayar patungan bersama-sama."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-171",
+    "level": "N4",
+    "kanji": "洗",
+    "meaning_id": "Mencuci",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "あら(う)"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "洗濯",
+        "reading": "せんたく",
+        "meaning_id": "mencuci pakaian",
+        "example_jp": "天気がいいので日曜日に洗濯をします。",
+        "example_reading": "てんき が いい ので にちようび に せんたく を します。",
+        "example_id": "Karena cuaca cerah, hari Minggu saya mencuci pakaian."
+      },
+      {
+        "jp": "手を洗う",
+        "reading": "てをあらう",
+        "meaning_id": "mencuci tangan",
+        "example_jp": "家に帰ったらすぐ手を洗ってください。",
+        "example_reading": "いえ に かえったら すぐ て を あらって ください。",
+        "example_id": "Begitu pulang ke rumah, tolong segera cuci tangan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-172",
+    "level": "N4",
+    "kanji": "泳",
+    "meaning_id": "Berenang",
+    "onyomi": [
+      "エイ"
+    ],
+    "kunyomi": [
+      "およ(ぐ)"
+    ],
+    "stroke_count": 8,
+    "hyougen": [
+      {
+        "jp": "泳ぐ",
+        "reading": "およぐ",
+        "meaning_id": "berenang",
+        "example_jp": "毎週プールで一時間ぐらい泳ぎます。",
+        "example_reading": "まいしゅう プール で いちじかん ぐらい およぎます。",
+        "example_id": "Setiap minggu saya berenang sekitar satu jam di kolam renang."
+      },
+      {
+        "jp": "水泳",
+        "reading": "すいえい",
+        "meaning_id": "olahraga renang",
+        "example_jp": "弟は子どものときから水泳が得意です。",
+        "example_reading": "おとうと は こども の とき から すいえい が とくい です。",
+        "example_id": "Adik laki-laki saya mahir berenang sejak kecil."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-173",
+    "level": "N4",
+    "kanji": "遊",
+    "meaning_id": "Bermain",
+    "onyomi": [
+      "ユウ",
+      "ユ"
+    ],
+    "kunyomi": [
+      "あそ(ぶ)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "遊ぶ",
+        "reading": "あそぶ",
+        "meaning_id": "bermain / jalan-jalan",
+        "example_jp": "休みの日は友達と公園で遊びます。",
+        "example_reading": "やすみ の ひ は ともだち と こうえん で あそびます。",
+        "example_id": "Pada hari libur saya bermain bersama teman di taman."
+      },
+      {
+        "jp": "遊びに来る",
+        "reading": "あそびにくる",
+        "meaning_id": "datang berkunjung / main",
+        "example_jp": "今度ぜひ私の家に遊びに来てください。",
+        "example_reading": "こんど ぜひ わたし の いえ に あそび に きて ください。",
+        "example_id": "Lain kali silakan mampir bermain ke rumah saya."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-174",
+    "level": "N4",
+    "kanji": "寝",
+    "meaning_id": "Tidur / berbaring",
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "ね(る)",
+      "ね(かす)"
+    ],
+    "stroke_count": 13,
+    "hyougen": [
+      {
+        "jp": "寝る",
+        "reading": "ねる",
+        "meaning_id": "tidur",
+        "example_jp": "毎晩十一時ごろ寝るようにしています。",
+        "example_reading": "まいばん じゅういちじ ごろ ねる よう に して います。",
+        "example_id": "Setiap malam saya berusaha tidur sekitar pukul sebelas."
+      },
+      {
+        "jp": "寝坊",
+        "reading": "ねぼう",
+        "meaning_id": "kesiangan / bangun terlambat",
+        "example_jp": "目覚ましを忘れて今朝寝坊しました。",
+        "example_reading": "めざまし を わすれて けさ ねぼう しました。",
+        "example_id": "Karena lupa memasang alarm, pagi ini saya bangun kesiangan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-175",
+    "level": "N4",
+    "kanji": "覚",
+    "meaning_id": "Mengingat / menghafal / sadar",
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "おぼ(える)",
+      "さ(める)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "覚える",
+        "reading": "おぼえる",
+        "meaning_id": "menghafal / mengingat",
+        "example_jp": "新しい単語をカードで覚えています。",
+        "example_reading": "あたらしい たんご を カード で おぼえて います。",
+        "example_id": "Saya menghafal kosakata baru menggunakan kartu."
+      },
+      {
+        "jp": "目が覚める",
+        "reading": "めがさめる",
+        "meaning_id": "terbangun dari tidur",
+        "example_jp": "大きな音で夜中に目が覚めました。",
+        "example_reading": "おおきな おと で よなか に め が さめました。",
+        "example_id": "Saya terbangun tengah malam karena suara yang keras."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-176",
+    "level": "N4",
+    "kanji": "忘",
+    "meaning_id": "Lupa / melupakan",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "わす(れる)"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "忘れる",
+        "reading": "わすれる",
+        "meaning_id": "lupa",
+        "example_jp": "電車の中に傘を忘れてしまいました。",
+        "example_reading": "でんしゃ の なか に かさ を わすれて しまいました。",
+        "example_id": "Payung saya tidak sengaja tertinggal di dalam kereta."
+      },
+      {
+        "jp": "忘れ物",
+        "reading": "わすれもの",
+        "meaning_id": "barang yang tertinggal",
+        "example_jp": "降りるとき忘れ物に気をつけてください。",
+        "example_reading": "おりる とき わすれもの に き を つけて ください。",
+        "example_id": "Saat turun harap periksa barang bawaan agar tidak ada yang tertinggal."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-177",
+    "level": "N4",
+    "kanji": "払",
+    "meaning_id": "Membayar",
+    "onyomi": [
+      "フツ"
+    ],
+    "kunyomi": [
+      "はら(う)"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "お金を払う",
+        "reading": "おかねをはらう",
+        "meaning_id": "membayar uang",
+        "example_jp": "レジでお金を払って外に出ました。",
+        "example_reading": "レジ で おかね を はらって そと に でました。",
+        "example_id": "Saya membayar uang di kasir lalu keluar."
+      },
+      {
+        "jp": "カードで払う",
+        "reading": "カードではらう",
+        "meaning_id": "membayar dengan kartu",
+        "example_jp": "この店ではカードで払うことができます。",
+        "example_reading": "この みせ で は カード で はらう こと が できます。",
+        "example_id": "Di toko ini Anda bisa membayar dengan kartu."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-178",
+    "level": "N4",
+    "kanji": "置",
+    "meaning_id": "Meletakkan / menaruh",
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "お(く)"
+    ],
+    "stroke_count": 13,
+    "hyougen": [
+      {
+        "jp": "机に置く",
+        "reading": "つくえにおく",
+        "meaning_id": "meletakkan di meja",
+        "example_jp": "書類を先生の机に置いておきました。",
+        "example_reading": "しょるい を せんせい の つくえ に おいて おきました。",
+        "example_id": "Saya sudah meletakkan dokumen di meja guru."
+      },
+      {
+        "jp": "置いてある",
+        "reading": "おいてある",
+        "meaning_id": "tersedia / tergeletak di",
+        "example_jp": "玄関に傘がたくさん置いてあります。",
+        "example_reading": "げんかん に かさ が たくさん おいて あります。",
+        "example_id": "Di pintu masuk banyak payung yang diletakkan."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-179",
+    "level": "N4",
+    "kanji": "助",
+    "meaning_id": "Membantu / menolong",
+    "onyomi": [
+      "ジョ"
+    ],
+    "kunyomi": [
+      "たす(ける)",
+      "たす(かる)"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "助ける",
+        "reading": "たすける",
+        "meaning_id": "menolong / menyelamatkan",
+        "example_jp": "困っている人をみんなで助けました。",
+        "example_reading": "こまって いる ひと を みんな で たすけました。",
+        "example_id": "Kami semua menolong orang yang sedang kesulitan."
+      },
+      {
+        "jp": "助かる",
+        "reading": "たすかる",
+        "meaning_id": "terbantu / terselamatkan",
+        "example_jp": "手伝ってくれて本当に助かりました。",
+        "example_reading": "てつだって くれて ほんとう に たすかりました。",
+        "example_id": "Saya benar-benar terbantu karena Anda sudah membantu."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-180",
+    "level": "N4",
+    "kanji": "選",
+    "meaning_id": "Memilih",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "えら(ぶ)"
+    ],
+    "stroke_count": 15,
+    "hyougen": [
+      {
+        "jp": "選ぶ",
+        "reading": "えらぶ",
+        "meaning_id": "memilih",
+        "example_jp": "母の誕生日のプレゼントを選んでいます。",
+        "example_reading": "はは の たんじょうび の プレゼント を えらんで います。",
+        "example_id": "Saya sedang memilih hadiah ulang tahun untuk ibu."
+      },
+      {
+        "jp": "選手",
+        "reading": "せんしゅ",
+        "meaning_id": "atlet / pemain",
+        "example_jp": "あの選手は毎日熱心に練習しています。",
+        "example_reading": "あの せんしゅ は まいにち ねっしん に れんしゅう して います。",
+        "example_id": "Atlet itu berlatih dengan tekun setiap hari."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-181",
+    "level": "N4",
+    "kanji": "飛",
+    "meaning_id": "Terbang / melompat",
+    "onyomi": [
+      "ヒ"
+    ],
+    "kunyomi": [
+      "と(ぶ)",
+      "と(ばす)"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "飛行機",
+        "reading": "ひこうき",
+        "meaning_id": "pesawat terbang",
+        "example_jp": "飛行機でジャカルタから東京へ行きます。",
+        "example_reading": "ひこうき で ジャカルタ から とうきょう へ いきます。",
+        "example_id": "Saya pergi dari Jakarta ke Tokyo naik pesawat terbang."
+      },
+      {
+        "jp": "空を飛ぶ",
+        "reading": "そらをとぶ",
+        "meaning_id": "terbang di langit",
+        "example_jp": "鳥が青い空を気持ちよさそうに飛んでいます。",
+        "example_reading": "とり が あおい そら を きもちよさそう に とんで います。",
+        "example_id": "Burung terbang di langit biru tampak sangat leluasa."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-182",
+    "level": "N4",
+    "kanji": "勝",
+    "meaning_id": "Menang",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "か(つ)",
+      "まさ(る)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "試合に勝つ",
+        "reading": "しあいにかつ",
+        "meaning_id": "memenangkan pertandingan",
+        "example_jp": "練習を頑張ったので試合に勝ちました。",
+        "example_reading": "れんしゅう を がんばった ので しあい に かちました。",
+        "example_id": "Karena berjuang keras berlatih, kami memenangkan pertandingan."
+      },
+      {
+        "jp": "優勝",
+        "reading": "ゆうしょう",
+        "meaning_id": "juara pertama / menang kejuaraan",
+        "example_jp": "私たちのチームが大会で優勝しました。",
+        "example_reading": "わたしたち の チーム が たいかい で ゆうしょう しました。",
+        "example_id": "Tim kami menjadi juara pertama dalam turnamen."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-183",
+    "level": "N4",
+    "kanji": "負",
+    "meaning_id": "Kalah / menanggung",
+    "onyomi": [
+      "フ"
+    ],
+    "kunyomi": [
+      "ま(ける)",
+      "お(う)"
+    ],
+    "stroke_count": 9,
+    "hyougen": [
+      {
+        "jp": "負ける",
+        "reading": "まける",
+        "meaning_id": "kalah",
+        "example_jp": "昨日のサッカーの試合に負けて残念でした。",
+        "example_reading": "きのう の サッカー の しあい に まけて ざんねん でした。",
+        "example_id": "Sayang sekali kami kalah dalam pertandingan sepak bola kemarin."
+      },
+      {
+        "jp": "勝負",
+        "reading": "しょうぶ",
+        "meaning_id": "menang-kalah / duel pertandingan",
+        "example_jp": "最後までどちらが勝つか分からない勝負でした。",
+        "example_reading": "さいご まで どちら が かつ か わからない しょうぶ でした。",
+        "example_id": "Itu adalah pertandingan yang tidak bisa ditebak pemenangnya sampai akhir."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-184",
+    "level": "N4",
+    "kanji": "笑",
+    "meaning_id": "Tertawa / tersenyum",
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "わら(う)",
+      "え(む)"
+    ],
+    "stroke_count": 10,
+    "hyougen": [
+      {
+        "jp": "笑う",
+        "reading": "わらう",
+        "meaning_id": "tertawa",
+        "example_jp": "面白い話を聞いてみんなで笑いました。",
+        "example_reading": "おもしろい はなし を きいて みんな で わらいました。",
+        "example_id": "Mendengar cerita lucu, kami semua tertawa bersama."
+      },
+      {
+        "jp": "笑い声",
+        "reading": "わらいごえ",
+        "meaning_id": "suara tawa",
+        "example_jp": "部屋から楽しそうな笑い声が聞こえます。",
+        "example_reading": "へや から たのしそうな わらいごえ が きこえます。",
+        "example_id": "Dari dalam kamar terdengar suara tawa yang riang."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-185",
+    "level": "N4",
+    "kanji": "続",
+    "meaning_id": "Berlanjut / melanjutkan",
+    "onyomi": [
+      "ゾク"
+    ],
+    "kunyomi": [
+      "つづ(く)",
+      "つづ(ける)"
+    ],
+    "stroke_count": 13,
+    "hyougen": [
+      {
+        "jp": "続く",
+        "reading": "つづく",
+        "meaning_id": "berlanjut",
+        "example_jp": "昨日から冷たい雨がずっと続いています。",
+        "example_reading": "きのう から つめたい あめ が ずっと つづいて います。",
+        "example_id": "Sejak kemarin hujan dingin terus berlanjut."
+      },
+      {
+        "jp": "続ける",
+        "reading": "つづける",
+        "meaning_id": "melanjutkan / meneruskan",
+        "example_jp": "これからも日本語の勉強を続けます。",
+        "example_reading": "これからも にほんご の べんきょう を つづけます。",
+        "example_id": "Mulai sekarang pun saya akan terus belajar bahasa Jepang."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-186",
+    "level": "N4",
+    "kanji": "忙",
+    "meaning_id": "Sibuk",
+    "onyomi": [
+      "ボウ"
+    ],
+    "kunyomi": [
+      "いそが(しい)"
+    ],
+    "stroke_count": 6,
+    "hyougen": [
+      {
+        "jp": "忙しい",
+        "reading": "いそがしい",
+        "meaning_id": "sibuk",
+        "example_jp": "年末は仕事がとても忙しくなります。",
+        "example_reading": "ねんまつ は しごと が とても いそがしく なります。",
+        "example_id": "Menjelang akhir tahun pekerjaan menjadi sangat sibuk."
+      },
+      {
+        "jp": "忙しい毎日",
+        "reading": "いそがしいまいにち",
+        "meaning_id": "keseharian yang sibuk",
+        "example_jp": "忙しい毎日ですが、休む時間も大切です。",
+        "example_reading": "いそがしい まいにち です が、やすむ じかん も たいせつ です。",
+        "example_id": "Meski hari-hari sibuk, waktu beristirahat juga penting."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-187",
+    "level": "N4",
+    "kanji": "痛",
+    "meaning_id": "Sakit / nyeri",
+    "onyomi": [
+      "ツウ"
+    ],
+    "kunyomi": [
+      "いた(い)",
+      "いた(む)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "痛い",
+        "reading": "いたい",
+        "meaning_id": "sakit / nyeri",
+        "example_jp": "たくさん歩いたので足が痛いです。",
+        "example_reading": "たくさん あるいた ので あし が いたい です。",
+        "example_id": "Karena berjalan jauh, kaki saya sakit."
+      },
+      {
+        "jp": "頭痛",
+        "reading": "ずつう",
+        "meaning_id": "sakit kepala",
+        "example_jp": "頭痛がするので薬を飲んで寝ます。",
+        "example_reading": "ずつう が する ので くすり を のんで ねます。",
+        "example_id": "Karena sakit kepala, saya minum obat lalu tidur."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-188",
+    "level": "N4",
+    "kanji": "静",
+    "meaning_id": "Tenang / sunyi",
+    "onyomi": [
+      "セイ",
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "しず(か)"
+    ],
+    "stroke_count": 14,
+    "hyougen": [
+      {
+        "jp": "静か",
+        "reading": "しずか",
+        "meaning_id": "tenang / sepi",
+        "example_jp": "夜の図書館はとても静かです。",
+        "example_reading": "よる の としょかん は とても しずか です。",
+        "example_id": "Perpustakaan di malam hari sangat tenang."
+      },
+      {
+        "jp": "静かにする",
+        "reading": "しずかにする",
+        "meaning_id": "diam / tenang",
+        "example_jp": "病院の中では静かにしてください。",
+        "example_reading": "びょういん の なか で は しずか に して ください。",
+        "example_id": "Di dalam rumah sakit harap tenang."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-189",
+    "level": "N4",
+    "kanji": "危",
+    "meaning_id": "Berbahaya",
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "あぶ(ない)",
+      "あや(うい)"
+    ],
+    "stroke_count": 6,
+    "hyougen": [
+      {
+        "jp": "危ない",
+        "reading": "あぶない",
+        "meaning_id": "berbahaya",
+        "example_jp": "スマホを見ながら歩くのは危ないです。",
+        "example_reading": "スマホ を みながら あるく の は あぶない です。",
+        "example_id": "Berjalan sambil melihat ponsel itu berbahaya."
+      },
+      {
+        "jp": "危険",
+        "reading": "きけん",
+        "meaning_id": "bahaya / berisiko",
+        "example_jp": "ここは危険なので入らないでください。",
+        "example_reading": "ここ は きけん なので はいらない で ください。",
+        "example_id": "Di sini berbahaya, jadi jangan masuk."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-190",
+    "level": "N4",
+    "kanji": "良",
+    "meaning_id": "Baik / bagus",
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [
+      "よ(い)"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "良い",
+        "reading": "よい",
+        "meaning_id": "baik / bagus",
+        "example_jp": "健康のために良い生活習慣が大切です。",
+        "example_reading": "けんこう の ため に よい せいかつしゅうかん が たいせつ です。",
+        "example_id": "Demi kesehatan, kebiasaan hidup yang baik itu penting."
+      },
+      {
+        "jp": "仲が良い",
+        "reading": "なかがよい",
+        "meaning_id": "akrab / hubungannya baik",
+        "example_jp": "兄と弟はとても仲が良いです。",
+        "example_reading": "あに と おとうと は とても なか が よい です。",
+        "example_id": "Kakak dan adik laki-laki saya sangat akrab."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-191",
+    "level": "N4",
+    "kanji": "低",
+    "meaning_id": "Rendah",
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "ひく(い)"
+    ],
+    "stroke_count": 7,
+    "hyougen": [
+      {
+        "jp": "低い",
+        "reading": "ひくい",
+        "meaning_id": "rendah / pendek (tinggi badan)",
+        "example_jp": "このテーブルは少し低いです。",
+        "example_reading": "この テーブル は すこし ひくい です。",
+        "example_id": "Meja ini agak rendah."
+      },
+      {
+        "jp": "気温が低い",
+        "reading": "きおんがひくい",
+        "meaning_id": "suhu udara rendah",
+        "example_jp": "今日は朝から気温が低いですね。",
+        "example_reading": "きょう は あさ から きおん が ひくい です ね。",
+        "example_id": "Hari ini sejak pagi suhu udaranya rendah, ya."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-192",
+    "level": "N4",
+    "kanji": "短",
+    "meaning_id": "Pendek",
+    "onyomi": [
+      "タン"
+    ],
+    "kunyomi": [
+      "みじか(い)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "短い",
+        "reading": "みじかい",
+        "meaning_id": "pendek / singkat",
+        "example_jp": "冬は昼の時間が短いです。",
+        "example_reading": "ふゆ は ひる の じかん が みじかい です。",
+        "example_id": "Pada musim dingin waktu siang hari pendek."
+      },
+      {
+        "jp": "短い休み",
+        "reading": "みじかいやすみ",
+        "meaning_id": "liburan singkat",
+        "example_jp": "短い休みを使って温泉へ行きました。",
+        "example_reading": "みじかい やすみ を つかって おんせん へ いきました。",
+        "example_id": "Saya memanfaatkan liburan singkat untuk pergi ke pemandian air panas."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-193",
+    "level": "N4",
+    "kanji": "太",
+    "meaning_id": "Gemuk / tebal / besar",
+    "onyomi": [
+      "タイ",
+      "タ"
+    ],
+    "kunyomi": [
+      "ふと(い)",
+      "ふと(る)"
+    ],
+    "stroke_count": 4,
+    "hyougen": [
+      {
+        "jp": "太い",
+        "reading": "ふとい",
+        "meaning_id": "tebal / besar (diameter)",
+        "example_jp": "ここに太いペンで名前を書いてください。",
+        "example_reading": "ここ に ふとい ペン で なまえ を かいて ください。",
+        "example_id": "Tolong tulis nama di sini dengan spidol yang tebal."
+      },
+      {
+        "jp": "太る",
+        "reading": "ふとる",
+        "meaning_id": "menjadi gemuk / bertambah berat",
+        "example_jp": "甘いものを食べすぎて少し太りました。",
+        "example_reading": "あまい もの を たべすぎて すこし ふとりました。",
+        "example_id": "Karena terlalu banyak makan yang manis, berat badan saya agak naik."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-194",
+    "level": "N4",
+    "kanji": "細",
+    "meaning_id": "Tipis / halus / sempit",
+    "onyomi": [
+      "サイ"
+    ],
+    "kunyomi": [
+      "ほそ(い)",
+      "こま(かい)"
+    ],
+    "stroke_count": 11,
+    "hyougen": [
+      {
+        "jp": "細い道",
+        "reading": "ほそいみち",
+        "meaning_id": "jalan sempit",
+        "example_jp": "駅の裏に細い道があります。",
+        "example_reading": "えき の うら に ほそい みち が あります。",
+        "example_id": "Di belakang stasiun ada jalan yang sempit."
+      },
+      {
+        "jp": "細かいお金",
+        "reading": "こまかいおかね",
+        "meaning_id": "uang kecil / receh",
+        "example_jp": "すみません、細かいお金がありますか。",
+        "example_reading": "すみません、こまかい おかね が あります か。",
+        "example_id": "Maaf, apakah Anda punya uang receh?"
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-195",
+    "level": "N4",
+    "kanji": "有",
+    "meaning_id": "Ada / memiliki / terkenal",
+    "onyomi": [
+      "ユウ",
+      "ウ"
+    ],
+    "kunyomi": [
+      "あ(る)"
+    ],
+    "stroke_count": 6,
+    "hyougen": [
+      {
+        "jp": "有名",
+        "reading": "ゆうめい",
+        "meaning_id": "terkenal",
+        "example_jp": "富士山は世界中で有名な山です。",
+        "example_reading": "ふじさん は せかいじゅう で ゆうめいな やま です。",
+        "example_id": "Gunung Fuji adalah gunung yang terkenal di seluruh dunia."
+      },
+      {
+        "jp": "有料",
+        "reading": "ゆうりょう",
+        "meaning_id": "berbayar",
+        "example_jp": "この駐車場は朝から夜まで有料です。",
+        "example_reading": "この ちゅうしゃじょう は あさ から よる まで ゆうりょう です。",
+        "example_id": "Tempat parkir ini berbayar dari pagi sampai malam."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-196",
+    "level": "N4",
+    "kanji": "無",
+    "meaning_id": "Tidak ada / tanpa",
+    "onyomi": [
+      "ム",
+      "ブ"
+    ],
+    "kunyomi": [
+      "な(い)"
+    ],
+    "stroke_count": 12,
+    "hyougen": [
+      {
+        "jp": "無理",
+        "reading": "むり",
+        "meaning_id": "mustahil / memaksakan diri",
+        "example_jp": "疲れているときは無理をしないでください。",
+        "example_reading": "つかれて いる とき は むり を しないで ください。",
+        "example_id": "Saat lelah tolong jangan memaksakan diri."
+      },
+      {
+        "jp": "無事",
+        "reading": "ぶじ",
+        "meaning_id": "selamat / aman",
+        "example_jp": "飛行機は無事に空港へ着きました。",
+        "example_reading": "ひこうき は ぶじ に くうこう へ つきました。",
+        "example_id": "Pesawat telah tiba di bandara dengan selamat."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-197",
+    "level": "N4",
+    "kanji": "不",
+    "meaning_id": "Tidak / negatif",
+    "onyomi": [
+      "フ",
+      "ブ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 4,
+    "hyougen": [
+      {
+        "jp": "不便",
+        "reading": "ふべん",
+        "meaning_id": "tidak praktis / merepotkan",
+        "example_jp": "駅が遠くて少し不便な場所です。",
+        "example_reading": "えき が とおくて すこし ふべんな ばしょ です。",
+        "example_id": "Karena stasiun jauh, tempat ini agak kurang praktis."
+      },
+      {
+        "jp": "不安",
+        "reading": "ふあん",
+        "meaning_id": "cemas / khawatir",
+        "example_jp": "初めての生活で少し不安です。",
+        "example_reading": "はじめて の せいかつ で すこし ふあん です。",
+        "example_id": "Karena ini kehidupan baru pertama kalinya, saya sedikit cemas."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-198",
+    "level": "N4",
+    "kanji": "理",
+    "meaning_id": "Alasan / logika / mengurus",
+    "onyomi": [
+      "リ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 11,
+    "hyougen": [
+      {
+        "jp": "料理",
+        "reading": "りょうり",
+        "meaning_id": "masakan / memasak",
+        "example_jp": "週末は自分で料理を作ることが多いです。",
+        "example_reading": "しゅうまつ は じぶん で りょうり を つくる こと が おおい です。",
+        "example_id": "Di akhir pekan saya sering memasak sendiri."
+      },
+      {
+        "jp": "理由",
+        "reading": "りゆう",
+        "meaning_id": "alasan",
+        "example_jp": "遅れた理由を先生に説明しました。",
+        "example_reading": "おくれた りゆう を せんせい に せつめい しました。",
+        "example_id": "Saya menjelaskan alasan terlambat kepada guru."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-199",
+    "level": "N4",
+    "kanji": "由",
+    "meaning_id": "Alasan / asal / bebas",
+    "onyomi": [
+      "ユ",
+      "ユウ",
+      "ユイ"
+    ],
+    "kunyomi": [
+      "よし"
+    ],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "自由",
+        "reading": "じゆう",
+        "meaning_id": "bebas",
+        "example_jp": "休みの日は自由に時間を使っています。",
+        "example_reading": "やすみ の ひ は じゆう に じかん を つかって います。",
+        "example_id": "Pada hari libur saya menggunakan waktu dengan bebas."
+      },
+      {
+        "jp": "理由を書く",
+        "reading": "りゆうをかく",
+        "meaning_id": "menulis alasan",
+        "example_jp": "休むときはここに理由を書いてください。",
+        "example_reading": "やすむ とき は ここ に りゆう を かいて ください。",
+        "example_id": "Saat izin tidak masuk, tolong tulis alasannya di sini."
+      }
+    ]
+  },
+  {
+    "id": "kanji-n4-200",
+    "level": "N4",
+    "kanji": "以",
+    "meaning_id": "Sejak / lebih dari / kurang dari",
+    "onyomi": [
+      "イ"
+    ],
+    "kunyomi": [],
+    "stroke_count": 5,
+    "hyougen": [
+      {
+        "jp": "以上",
+        "reading": "いじょう",
+        "meaning_id": "lebih dari / ke atas",
+        "example_jp": "駅から歩いて十分以上かかります。",
+        "example_reading": "えき から あるいて じゅっぷん いじょう かかります。",
+        "example_id": "Berjalan kaki dari stasiun memakan waktu lebih dari sepuluh menit."
+      },
+      {
+        "jp": "以下",
+        "reading": "いか",
+        "meaning_id": "kurang dari / ke bawah",
+        "example_jp": "この部屋は十人以下で使ってください。",
+        "example_reading": "この へや は じゅうにん いか で つかって ください。",
+        "example_id": "Ruangan ini harap digunakan oleh sepuluh orang atau kurang."
+      }
+    ]
   }
 ]
