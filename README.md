@@ -30,7 +30,7 @@ Statistik akurasi per huruf kana tetap disimpan lokal di perangkat.
 | Path | Isi |
 |---|---|
 | `data/kana/kana.json` | Gojuon (46), Dakuten (25), Yoon (33) |
-| `data/kanji/{n5,n4,n3}.json` | Kanji + hyougen (`N5=100, N4=80, N3=15`; total 195) |
+| `data/kanji/{n5,n4,n3}.json` | Kanji + hyougen (`N5=100, N4=140, N3=15`; total 255) |
 | `data/bunpou/{n5,n4,n3}.json` | Pola tata bahasa + drill `fill_blank` / `star_order` (`N5=18, N4=9, N3=9`; total 36) |
 | `data/exams/*.json` | 9 paket ujian: `jft_paket_{1,2,3}`, `jlpt_n5_{1,2}`, `jlpt_n4_{1,2}`, `jlpt_n3_{1,2}` |
 | `src/lib/schemas.ts` | Zod schema semua konten (divalidasi saat aplikasi dimuat) |
